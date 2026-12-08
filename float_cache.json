@@ -137,11 +137,11 @@
  },
  "WQEY": {
   "ticker": "WQEY",
-  "value": 4088268,
-  "status": "exact",
-  "source": "yahoo_float",
-  "as_of": "2026-10-09",
-  "expires": "2026-10-30T20:01:24.108032+00:00"
+  "value": 5734739,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:05.757777+00:00"
  },
  "MKDW": {
   "ticker": "MKDW",
@@ -1041,11 +1041,11 @@
  },
  "CHGA": {
   "ticker": "CHGA",
-  "value": 974577,
-  "status": "exact",
-  "source": "yahoo_float",
-  "as_of": "2026-10-09",
-  "expires": "2026-10-30T20:01:27.272042+00:00"
+  "value": 1936274,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:05.227007+00:00"
  },
  "SRFM": {
   "ticker": "SRFM",
@@ -2572,8 +2572,8 @@
   "value": 5481104,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-02",
-  "expires": "2026-11-23T21:52:03.330017+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:05.878955+00:00"
  },
  "RENX": {
   "ticker": "RENX",
@@ -3033,11 +3033,11 @@
  },
  "GLOO": {
   "ticker": "GLOO",
-  "value": 31038176,
-  "status": "exact",
-  "source": "yahoo_float",
-  "as_of": "2026-10-09",
-  "expires": "2026-10-30T20:01:34.553012+00:00"
+  "value": 91531041,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.186710+00:00"
  },
  "JELD": {
   "ticker": "JELD",
@@ -3292,8 +3292,8 @@
   "value": 49226743,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:43.033684+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:05.458734+00:00"
  },
  "RPID": {
   "ticker": "RPID",
@@ -3612,8 +3612,8 @@
   "value": 76640011,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:43.536084+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.369620+00:00"
  },
  "SOTK": {
   "ticker": "SOTK",
@@ -3985,19 +3985,19 @@
  },
  "MYSE": {
   "ticker": "MYSE",
-  "value": 4901896,
-  "status": "exact",
-  "source": "yahoo_float",
-  "as_of": "2026-10-09",
-  "expires": "2026-10-30T20:01:37.862959+00:00"
+  "value": 5196430,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:05.159231+00:00"
  },
  "FRSX": {
   "ticker": "FRSX",
-  "value": 4126507,
+  "value": 412651,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-02",
-  "expires": "2026-11-23T21:52:22.729371+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.064863+00:00"
  },
  "RCON": {
   "ticker": "RCON",
@@ -4105,11 +4105,11 @@
  },
  "IMUX": {
   "ticker": "IMUX",
-  "value": 13644467,
+  "value": 15880822,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-02",
-  "expires": "2026-11-23T21:52:19.191393+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.875575+00:00"
  },
  "OPTX": {
   "ticker": "OPTX",
@@ -4473,11 +4473,11 @@
  },
  "PALI": {
   "ticker": "PALI",
-  "value": 174270558,
+  "value": 179477820,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-02",
-  "expires": "2026-11-23T21:52:25.486011+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.003014+00:00"
  },
  "NNBR": {
   "ticker": "NNBR",
@@ -4953,11 +4953,11 @@
  },
  "LCTX": {
   "ticker": "LCTX",
-  "value": 252954764,
+  "value": 255109894,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:45.016466+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.473318+00:00"
  },
  "PRLD": {
   "ticker": "PRLD",
@@ -5201,11 +5201,11 @@
  },
  "ELUT": {
   "ticker": "ELUT",
-  "value": 44289230,
+  "value": 44397650,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-02",
-  "expires": "2026-11-23T21:52:23.480548+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.670108+00:00"
  },
  "MARA": {
   "ticker": "MARA",
@@ -5369,11 +5369,11 @@
  },
  "EPRX": {
   "ticker": "EPRX",
-  "value": 55668696,
-  "status": "exact",
-  "source": "yahoo_float",
-  "as_of": "2026-10-09",
-  "expires": "2026-10-30T20:01:42.501369+00:00"
+  "value": 67268251,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.810948+00:00"
  },
  "SPRY": {
   "ticker": "SPRY",
@@ -6585,11 +6585,11 @@
  },
  "GAME": {
   "ticker": "GAME",
-  "value": 18617082,
+  "value": 18054243,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:44.313277+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.374397+00:00"
  },
  "LYEL": {
   "ticker": "LYEL",
@@ -6609,11 +6609,11 @@
  },
  "DERM": {
   "ticker": "DERM",
-  "value": 28224395,
+  "value": 28230645,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-10-16",
-  "expires": "2026-11-06T16:50:14.928357+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.320196+00:00"
  },
  "MGNX": {
   "ticker": "MGNX",
@@ -6868,8 +6868,8 @@
   "value": 69896274,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:45.014763+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.815864+00:00"
  },
  "OBAI": {
   "ticker": "OBAI",
@@ -6993,11 +6993,11 @@
  },
  "ANNX": {
   "ticker": "ANNX",
-  "value": 189579134,
+  "value": 190763984,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-10-20",
-  "expires": "2026-11-10T17:17:21.187401+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.947758+00:00"
  },
  "NUCLW": {
   "ticker": "NUCLW",
@@ -7433,11 +7433,11 @@
  },
  "STRO": {
   "ticker": "STRO",
-  "value": 16570439,
+  "value": 16601411,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-13",
-  "expires": "2026-12-04T19:50:35.797869+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.600563+00:00"
  },
  "NIVF": {
   "ticker": "NIVF",
@@ -7484,8 +7484,8 @@
   "value": 81291520,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-13",
-  "expires": "2026-12-04T19:50:35.539993+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.766127+00:00"
  },
  "LIDR": {
   "ticker": "LIDR",
@@ -7609,11 +7609,11 @@
  },
  "FCDH": {
   "ticker": "FCDH",
-  "value": 4576918,
+  "value": 915383,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-10-27",
-  "expires": "2026-11-17T18:12:14.978479+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:05.798744+00:00"
  },
  "AETR": {
   "ticker": "AETR",
@@ -7729,11 +7729,11 @@
  },
  "WYFI": {
   "ticker": "WYFI",
-  "value": 17681244,
-  "status": "exact",
-  "source": "yahoo_float",
-  "as_of": "2026-11-16",
-  "expires": "2026-12-07T22:13:08.156927+00:00"
+  "value": 45287751,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.216213+00:00"
  },
  "LPTH": {
   "ticker": "LPTH",
@@ -7844,16 +7844,16 @@
   "value": 149329434,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:44.362759+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.604301+00:00"
  },
  "AZUL": {
   "ticker": "AZUL",
   "value": 201134053,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:43.026172+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.600997+00:00"
  },
  "TPET": {
   "ticker": "TPET",
@@ -7876,8 +7876,8 @@
   "value": 225101943,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:44.306243+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.501927+00:00"
  },
  "OMEX": {
   "ticker": "OMEX",
@@ -7900,16 +7900,16 @@
   "value": 242826817,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:44.364003+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.078083+00:00"
  },
  "SGML": {
   "ticker": "SGML",
   "value": 112690313,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:43.626780+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.474325+00:00"
  },
  "BDTX": {
   "ticker": "BDTX",
@@ -7924,8 +7924,8 @@
   "value": 243722438,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:43.627932+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.606866+00:00"
  },
  "BCAX": {
   "ticker": "BCAX",
@@ -8889,11 +8889,11 @@
  },
  "UPLD": {
   "ticker": "UPLD",
-  "value": 2131100,
-  "status": "exact",
-  "source": "yahoo_float",
-  "as_of": "2026-11-06",
-  "expires": "2026-11-27T19:33:32.123338+00:00"
+  "value": 2838697,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:05.910815+00:00"
  },
  "IAM": {
   "ticker": "IAM",
@@ -9257,11 +9257,11 @@
  },
  "SLQT": {
   "ticker": "SLQT",
-  "value": 179442235,
+  "value": 9009299,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-11",
-  "expires": "2026-12-02T19:44:01.384630+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:05.581054+00:00"
  },
  "LUCK": {
   "ticker": "LUCK",
@@ -9705,11 +9705,11 @@
  },
  "IDN": {
   "ticker": "IDN",
-  "value": 19708404,
-  "status": "exact",
-  "source": "yahoo_float",
-  "as_of": "2026-11-16",
-  "expires": "2026-12-07T22:13:08.532038+00:00"
+  "value": 20418350,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.437708+00:00"
  },
  "AZI": {
   "ticker": "AZI",
@@ -9724,56 +9724,56 @@
   "value": 3421292,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:42.287686+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:04.855133+00:00"
  },
  "CUE": {
   "ticker": "CUE",
-  "value": 7264414,
+  "value": 8359523,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:42.278860+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:04.850055+00:00"
  },
  "RCT": {
   "ticker": "RCT",
-  "value": 107354615,
+  "value": 1400000,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:42.280174+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:05.478513+00:00"
  },
  "BRFH": {
   "ticker": "BRFH",
-  "value": 16308172,
+  "value": 16526777,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:42.289366+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.345470+00:00"
  },
  "PAVS": {
   "ticker": "PAVS",
   "value": 862973,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:42.290290+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:05.455594+00:00"
  },
  "FLNT": {
   "ticker": "FLNT",
   "value": 31712435,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:43.020720+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.032053+00:00"
  },
  "QDEL": {
   "ticker": "QDEL",
   "value": 68612588,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:43.640269+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.158305+00:00"
  },
  "KALA": {
   "ticker": "KALA",
@@ -9788,32 +9788,32 @@
   "value": 54556325,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:44.239621+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.500270+00:00"
  },
  "WKHS": {
   "ticker": "WKHS",
   "value": 10928585,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:44.314972+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.035513+00:00"
  },
  "STDN": {
   "ticker": "STDN",
   "value": 157830205,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:45.093589+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.896850+00:00"
  },
  "PLBY": {
   "ticker": "PLBY",
   "value": 117285934,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:45.019020+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.193590+00:00"
  },
  "GENB": {
   "ticker": "GENB",
@@ -9833,19 +9833,19 @@
  },
  "VANI": {
   "ticker": "VANI",
-  "value": 90203356,
+  "value": 95349736,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:45.497583+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.523779+00:00"
  },
  "HIHO": {
   "ticker": "HIHO",
   "value": 4626676,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-17",
-  "expires": "2026-12-08T21:04:45.647755+00:00"
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:05.800280+00:00"
  },
  "SPWR": {
   "ticker": "SPWR",
@@ -10849,11 +10849,11 @@
  },
  "TSGB": {
   "ticker": "TSGB",
-  "value": null,
-  "status": "missing",
-  "source": "none",
+  "value": 916903,
+  "status": "bound",
+  "source": "sec_edgar",
   "as_of": "2026-12-08",
-  "expires": "2026-12-08T08:11:35.036913+00:00"
+  "expires": "2026-12-29T23:39:04.855747+00:00"
  },
  "VIVS": {
   "ticker": "VIVS",
@@ -10877,7 +10877,7 @@
   "status": "missing",
   "source": "none",
   "as_of": "2026-12-08",
-  "expires": "2026-12-08T08:11:34.617679+00:00"
+  "expires": "2026-12-09T05:39:05.157872+00:00"
  },
  "IQMXW": {
   "ticker": "IQMXW",
@@ -10893,6 +10893,134 @@
   "status": "missing",
   "source": "none",
   "as_of": "2026-12-08",
-  "expires": "2026-12-08T08:11:34.607415+00:00"
+  "expires": "2026-12-09T05:39:04.849391+00:00"
+ },
+ "RITR": {
+  "ticker": "RITR",
+  "value": 62443750,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:04.848838+00:00"
+ },
+ "MYND": {
+  "ticker": "MYND",
+  "value": 6285947,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:04.853934+00:00"
+ },
+ "PPBT": {
+  "ticker": "PPBT",
+  "value": 1629590,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:05.168063+00:00"
+ },
+ "ZYMX": {
+  "ticker": "ZYMX",
+  "value": null,
+  "status": "missing",
+  "source": "none",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-09T05:39:04.854525+00:00"
+ },
+ "OMSW": {
+  "ticker": "OMSW",
+  "value": 22259591,
+  "status": "bound",
+  "source": "sec_edgar",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:04.848119+00:00"
+ },
+ "GROV": {
+  "ticker": "GROV",
+  "value": 42971538,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.122211+00:00"
+ },
+ "AGCC": {
+  "ticker": "AGCC",
+  "value": 42786500,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.218266+00:00"
+ },
+ "RACC": {
+  "ticker": "RACC",
+  "value": 9098529,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.292471+00:00"
+ },
+ "LANV": {
+  "ticker": "LANV",
+  "value": 139775805,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.655501+00:00"
+ },
+ "ASST": {
+  "ticker": "ASST",
+  "value": 127853935,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.766882+00:00"
+ },
+ "GLXY": {
+  "ticker": "GLXY",
+  "value": 385736936,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:06.895848+00:00"
+ },
+ "VNCE": {
+  "ticker": "VNCE",
+  "value": 12944749,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.144779+00:00"
+ },
+ "MNRO": {
+  "ticker": "MNRO",
+  "value": 31326927,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.351427+00:00"
+ },
+ "AZ": {
+  "ticker": "AZ",
+  "value": 45017299,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.200802+00:00"
+ },
+ "SPCB": {
+  "ticker": "SPCB",
+  "value": 6280452,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.522521+00:00"
+ },
+ "GSIT": {
+  "ticker": "GSIT",
+  "value": 38372073,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-08",
+  "expires": "2026-12-29T23:39:07.652866+00:00"
  }
 }
