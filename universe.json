@@ -1,10 +1,10 @@
 {
- "built_on": "2026-12-15",
- "built_at": "2026-12-15T10:06:32.987676+00:00",
+ "built_on": "2026-12-16",
+ "built_at": "2026-12-16T05:58:47.089215+00:00",
  "count": 243,
  "confirmed": 123,
  "unverified": 120,
- "reverse_split_tagged": 88,
+ "reverse_split_tagged": 87,
  "rules": {
   "price": [
    0.5,
@@ -61,7 +61,7 @@
   },
   {
    "price": 2.37,
-   "avg_vol": 2298720,
+   "avg_vol": 2305035,
    "range_pct": 32.2,
    "rally_pct": 367.8,
    "last_close_date": "2026-12-14",
@@ -93,7 +93,7 @@
   },
   {
    "price": 0.849,
-   "avg_vol": 4252709,
+   "avg_vol": 4255534,
    "range_pct": 31.8,
    "rally_pct": 838.4,
    "last_close_date": "2026-12-14",
@@ -128,24 +128,8 @@
    "reverse_split": false
   },
   {
-   "price": 0.547,
-   "avg_vol": 16630800,
-   "range_pct": 29.7,
-   "rally_pct": 554.5,
-   "last_close_date": "2026-12-14",
-   "ticker": "FGL",
-   "float": 75558,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": true,
-   "split_date": "2026-09-01",
-   "split_ratio": "100:1 Reverse split",
-   "days_since_split": 38,
-   "company": "Founder Group Ltd."
-  },
-  {
    "price": 1.87,
-   "avg_vol": 20630660,
+   "avg_vol": 20636080,
    "range_pct": 29.2,
    "rally_pct": 409.0,
    "last_close_date": "2026-12-14",
@@ -189,7 +173,7 @@
   },
   {
    "price": 1.69,
-   "avg_vol": 7556265,
+   "avg_vol": 7556970,
    "range_pct": 27.6,
    "rally_pct": 289.2,
    "last_close_date": "2026-12-14",
@@ -417,7 +401,7 @@
   },
   {
    "price": 2.19,
-   "avg_vol": 873281,
+   "avg_vol": 875156,
    "range_pct": 22.9,
    "rally_pct": 431.7,
    "last_close_date": "2026-12-14",
@@ -549,7 +533,7 @@
   },
   {
    "price": 2.07,
-   "avg_vol": 12342115,
+   "avg_vol": 12362995,
    "range_pct": 20.6,
    "rally_pct": 602.9,
    "last_close_date": "2026-12-14",
@@ -577,7 +561,7 @@
   },
   {
    "price": 1.27,
-   "avg_vol": 9670570,
+   "avg_vol": 9671105,
    "range_pct": 20.5,
    "rally_pct": 317.3,
    "last_close_date": "2026-12-14",
@@ -649,7 +633,7 @@
   },
   {
    "price": 0.529,
-   "avg_vol": 3507455,
+   "avg_vol": 3516865,
    "range_pct": 20.0,
    "rally_pct": 348.3,
    "last_close_date": "2026-12-14",
@@ -749,7 +733,7 @@
   },
   {
    "price": 0.554,
-   "avg_vol": 2406140,
+   "avg_vol": 2406915,
    "range_pct": 19.1,
    "rally_pct": 207.5,
    "last_close_date": "2026-12-14",
@@ -1073,7 +1057,7 @@
   },
   {
    "price": 4.07,
-   "avg_vol": 3643250,
+   "avg_vol": 3653990,
    "range_pct": 16.8,
    "rally_pct": 119.0,
    "last_close_date": "2026-12-14",
@@ -1094,7 +1078,7 @@
    "rally_pct": 1036.8,
    "last_close_date": "2026-12-14",
    "ticker": "RBNE",
-   "float": 1000000,
+   "float": 1091858,
    "float_status": "bound",
    "float_source": "yahoo_shares_full",
    "reverse_split": true,
@@ -1105,7 +1089,7 @@
   },
   {
    "price": 0.72,
-   "avg_vol": 1965205,
+   "avg_vol": 1966015,
    "range_pct": 16.4,
    "rally_pct": 111.9,
    "last_close_date": "2026-12-14",
@@ -1161,7 +1145,7 @@
   },
   {
    "price": 1.44,
-   "avg_vol": 1724575,
+   "avg_vol": 1727235,
    "range_pct": 16.2,
    "rally_pct": 123.4,
    "last_close_date": "2026-12-14",
@@ -1346,7 +1330,7 @@
    "rally_pct": 137.4,
    "last_close_date": "2026-12-14",
    "ticker": "ISPC",
-   "float": 964836,
+   "float": 1204907,
    "float_status": "bound",
    "float_source": "yahoo_shares_full",
    "reverse_split": true,
@@ -1405,7 +1389,7 @@
   },
   {
    "price": 0.784,
-   "avg_vol": 818965,
+   "avg_vol": 823270,
    "range_pct": 13.9,
    "rally_pct": 98.1,
    "last_close_date": "2026-12-14",
@@ -1437,7 +1421,7 @@
   },
   {
    "price": 1.0,
-   "avg_vol": 111150,
+   "avg_vol": 111925,
    "range_pct": 13.7,
    "rally_pct": 88.7,
    "last_close_date": "2026-12-14",
@@ -1509,7 +1493,7 @@
   },
   {
    "price": 1.82,
-   "avg_vol": 2422490,
+   "avg_vol": 2423110,
    "range_pct": 13.2,
    "rally_pct": 88.2,
    "last_close_date": "2026-12-14",
@@ -1589,7 +1573,7 @@
   },
   {
    "price": 0.658,
-   "avg_vol": 113885,
+   "avg_vol": 114540,
    "range_pct": 12.6,
    "rally_pct": 64.0,
    "last_close_date": "2026-12-14",
@@ -1641,7 +1625,7 @@
   },
   {
    "price": 2.46,
-   "avg_vol": 1796160,
+   "avg_vol": 1800035,
    "range_pct": 12.4,
    "rally_pct": 69.9,
    "last_close_date": "2026-12-14",
@@ -1704,6 +1688,18 @@
    "company": "Pmgc Holdings Inc"
   },
   {
+   "price": 1.25,
+   "avg_vol": 103919,
+   "range_pct": 11.2,
+   "rally_pct": null,
+   "last_close_date": "2026-12-15",
+   "ticker": "XRPNW",
+   "float": 1,
+   "float_status": "bound",
+   "float_source": "sec_edgar",
+   "reverse_split": false
+  },
+  {
    "price": 1.05,
    "avg_vol": 127360,
    "range_pct": 10.2,
@@ -1733,7 +1729,7 @@
   },
   {
    "price": 2.71,
-   "avg_vol": 1561740,
+   "avg_vol": 1562260,
    "range_pct": 9.5,
    "rally_pct": 70.9,
    "last_close_date": "2026-12-14",
@@ -1761,7 +1757,7 @@
   },
   {
    "price": 0.581,
-   "avg_vol": 11843990,
+   "avg_vol": 11846390,
    "range_pct": 88.3,
    "rally_pct": 6904.4,
    "last_close_date": "2026-12-14",
@@ -1793,7 +1789,7 @@
   },
   {
    "price": 1.27,
-   "avg_vol": 4007305,
+   "avg_vol": 4007920,
    "range_pct": 38.2,
    "rally_pct": 505.5,
    "last_close_date": "2026-12-14",
@@ -1805,7 +1801,7 @@
   },
   {
    "price": 1.54,
-   "avg_vol": 12654505,
+   "avg_vol": 12655790,
    "range_pct": 37.4,
    "rally_pct": 907.7,
    "last_close_date": "2026-12-14",
@@ -1828,6 +1824,22 @@
    "reverse_split": false
   },
   {
+   "price": 0.547,
+   "avg_vol": 16630800,
+   "range_pct": 29.7,
+   "rally_pct": 554.5,
+   "last_close_date": "2026-12-14",
+   "ticker": "FGL",
+   "float": 11357875,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": true,
+   "split_date": "2026-09-01",
+   "split_ratio": "100:1 Reverse split",
+   "days_since_split": 38,
+   "company": "Founder Group Ltd."
+  },
+  {
    "price": 0.53,
    "avg_vol": 1307735,
    "range_pct": 29.0,
@@ -1841,7 +1853,7 @@
   },
   {
    "price": 0.535,
-   "avg_vol": 3225365,
+   "avg_vol": 3226685,
    "range_pct": 28.2,
    "rally_pct": 909.6,
    "last_close_date": "2026-12-14",
@@ -1853,7 +1865,7 @@
   },
   {
    "price": 4.07,
-   "avg_vol": 3616230,
+   "avg_vol": 3618740,
    "range_pct": 28.0,
    "rally_pct": 253.4,
    "last_close_date": "2026-12-14",
@@ -1865,7 +1877,7 @@
   },
   {
    "price": 0.691,
-   "avg_vol": 17850915,
+   "avg_vol": 17851605,
    "range_pct": 27.1,
    "rally_pct": 320.0,
    "last_close_date": "2026-12-14",
@@ -1940,18 +1952,6 @@
    "reverse_split": false
   },
   {
-   "price": 2.0,
-   "avg_vol": 129657,
-   "range_pct": 25.5,
-   "rally_pct": null,
-   "last_close_date": "2026-12-14",
-   "ticker": "IQMXW",
-   "float": null,
-   "float_status": "unverified",
-   "float_source": "none",
-   "reverse_split": false
-  },
-  {
    "price": 1.04,
    "avg_vol": 183815,
    "range_pct": 24.9,
@@ -1977,7 +1977,7 @@
   },
   {
    "price": 2.73,
-   "avg_vol": 19422045,
+   "avg_vol": 19428845,
    "range_pct": 24.1,
    "rally_pct": 1232.0,
    "last_close_date": "2026-12-14",
@@ -2013,7 +2013,7 @@
   },
   {
    "price": 1.05,
-   "avg_vol": 1307325,
+   "avg_vol": 1319475,
    "range_pct": 23.6,
    "rally_pct": 481.8,
    "last_close_date": "2026-12-14",
@@ -2030,7 +2030,7 @@
    "rally_pct": 1410.9,
    "last_close_date": "2026-12-14",
    "ticker": "VESI",
-   "float": 10190074,
+   "float": 11338046,
    "float_status": "unverified",
    "float_source": "yahoo_shares_full",
    "reverse_split": false
@@ -2053,7 +2053,7 @@
   },
   {
    "price": 2.74,
-   "avg_vol": 7763460,
+   "avg_vol": 7764000,
    "range_pct": 22.4,
    "rally_pct": 259.8,
    "last_close_date": "2026-12-14",
@@ -2077,7 +2077,7 @@
   },
   {
    "price": 0.9,
-   "avg_vol": 12634395,
+   "avg_vol": 12637090,
    "range_pct": 22.1,
    "rally_pct": 305.7,
    "last_close_date": "2026-12-14",
@@ -2105,7 +2105,7 @@
   },
   {
    "price": 1.1,
-   "avg_vol": 507730,
+   "avg_vol": 508370,
    "range_pct": 21.8,
    "rally_pct": 299.4,
    "last_close_date": "2026-12-14",
@@ -2117,7 +2117,7 @@
   },
   {
    "price": 0.67,
-   "avg_vol": 194355,
+   "avg_vol": 195735,
    "range_pct": 21.4,
    "rally_pct": 116.7,
    "last_close_date": "2026-12-14",
@@ -2153,7 +2153,7 @@
   },
   {
    "price": 0.54,
-   "avg_vol": 2397320,
+   "avg_vol": 2397910,
    "range_pct": 21.1,
    "rally_pct": 133.8,
    "last_close_date": "2026-12-14",
@@ -2413,7 +2413,7 @@
   },
   {
    "price": 0.636,
-   "avg_vol": 3693260,
+   "avg_vol": 3702655,
    "range_pct": 17.8,
    "rally_pct": 125.5,
    "last_close_date": "2026-12-14",
@@ -2593,7 +2593,7 @@
   },
   {
    "price": 4.18,
-   "avg_vol": 353030,
+   "avg_vol": 353745,
    "range_pct": 15.4,
    "rally_pct": 101.4,
    "last_close_date": "2026-12-14",
@@ -2649,7 +2649,7 @@
   },
   {
    "price": 3.9,
-   "avg_vol": 301909,
+   "avg_vol": 302679,
    "range_pct": 15.2,
    "rally_pct": 135.3,
    "last_close_date": "2026-12-14",
@@ -2721,7 +2721,7 @@
   },
   {
    "price": 7.85,
-   "avg_vol": 2408575,
+   "avg_vol": 2410270,
    "range_pct": 14.7,
    "rally_pct": 180.7,
    "last_close_date": "2026-12-14",
@@ -2992,6 +2992,18 @@
    "reverse_split": false
   },
   {
+   "price": 2.3,
+   "avg_vol": 131319,
+   "range_pct": 13.5,
+   "rally_pct": null,
+   "last_close_date": "2026-12-15",
+   "ticker": "IQMXW",
+   "float": null,
+   "float_status": "unverified",
+   "float_source": "none",
+   "reverse_split": false
+  },
+  {
    "price": 1.1,
    "avg_vol": 350625,
    "range_pct": 13.5,
@@ -3065,7 +3077,7 @@
   },
   {
    "price": 0.98,
-   "avg_vol": 2799790,
+   "avg_vol": 2800700,
    "range_pct": 13.1,
    "rally_pct": 99.1,
    "last_close_date": "2026-12-14",
@@ -3266,22 +3278,6 @@
    "float_status": "unverified",
    "float_source": "yahoo_shares_full",
    "reverse_split": false
-  },
-  {
-   "price": 0.63,
-   "avg_vol": 405150,
-   "range_pct": 12.2,
-   "rally_pct": 101.7,
-   "last_close_date": "2026-12-14",
-   "ticker": "SRXH",
-   "float": 20184391,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": true,
-   "split_date": "2026-07-06",
-   "split_ratio": "59.99:1 Reverse split",
-   "days_since_split": 95,
-   "company": "Srx Global Inc"
   }
  ]
 }
