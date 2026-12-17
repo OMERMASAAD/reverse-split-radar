@@ -353,11 +353,11 @@
  },
  "IMCC": {
   "ticker": "IMCC",
-  "value": 614721,
+  "value": 652390,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-24",
-  "expires": "2026-12-15T00:03:17.360347+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:24.313964+00:00"
  },
  "OPNW": {
   "ticker": "OPNW",
@@ -428,8 +428,8 @@
   "value": 13076348,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:21.612408+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:25.674774+00:00"
  },
  "XHG": {
   "ticker": "XHG",
@@ -2068,8 +2068,8 @@
   "value": 382890063,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:23.482965+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:26.999917+00:00"
  },
  "ICCM": {
   "ticker": "ICCM",
@@ -2628,8 +2628,8 @@
   "value": 84849055,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:21.609132+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:25.732008+00:00"
  },
  "ENRD": {
   "ticker": "ENRD",
@@ -3124,8 +3124,8 @@
   "value": 54996019,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-24",
-  "expires": "2026-12-15T00:03:22.001651+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:26.414198+00:00"
  },
  "HSDT": {
   "ticker": "HSDT",
@@ -3684,8 +3684,8 @@
   "value": 18385054,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-02",
-  "expires": "2026-11-23T21:52:05.405458+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:25.781989+00:00"
  },
  "APRE": {
   "ticker": "APRE",
@@ -3748,8 +3748,8 @@
   "value": 3499144,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:21.962428+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:25.003655+00:00"
  },
  "SION": {
   "ticker": "SION",
@@ -4076,8 +4076,8 @@
   "value": 52952109,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-24",
-  "expires": "2026-12-15T22:34:26.735142+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:26.307907+00:00"
  },
  "FTEK": {
   "ticker": "FTEK",
@@ -4612,8 +4612,8 @@
   "value": 54303914,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-24",
-  "expires": "2026-12-15T22:34:26.872933+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:28.213586+00:00"
  },
  "EVCM": {
   "ticker": "EVCM",
@@ -4884,8 +4884,8 @@
   "value": 361075850,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-24",
-  "expires": "2026-12-15T00:03:32.190378+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:25.777354+00:00"
  },
  "AZIO": {
   "ticker": "AZIO",
@@ -4996,8 +4996,8 @@
   "value": 55593355,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:22.401794+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:26.788176+00:00"
  },
  "ARTV": {
   "ticker": "ARTV",
@@ -5524,8 +5524,8 @@
   "value": 96478311,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:22.118396+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:27.540233+00:00"
  },
  "AMTX": {
   "ticker": "AMTX",
@@ -5548,8 +5548,8 @@
   "value": 99027692,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:23.741520+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:27.574539+00:00"
  },
  "ATTT": {
   "ticker": "ATTT",
@@ -6073,19 +6073,19 @@
  },
  "CABO": {
   "ticker": "CABO",
-  "value": 5679997,
+  "value": 5680440,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:21.605288+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:24.306231+00:00"
  },
  "SWMR": {
   "ticker": "SWMR",
   "value": 19402274,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:22.000178+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:26.141190+00:00"
  },
  "GENK": {
   "ticker": "GENK",
@@ -6116,8 +6116,8 @@
   "value": 339306603,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:22.787245+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:26.309462+00:00"
  },
  "ILAG": {
   "ticker": "ILAG",
@@ -6164,8 +6164,8 @@
   "value": 20961020,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:22.305445+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:27.351157+00:00"
  },
  "SABS": {
   "ticker": "SABS",
@@ -6196,8 +6196,8 @@
   "value": 30959079,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:22.558368+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:27.230395+00:00"
  },
  "PLAG": {
   "ticker": "PLAG",
@@ -6220,8 +6220,8 @@
   "value": 285233278,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:22.096746+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:26.145312+00:00"
  },
  "SFIX": {
   "ticker": "SFIX",
@@ -6236,8 +6236,8 @@
   "value": 52300709,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:21.736339+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:26.594439+00:00"
  },
  "MNKD": {
   "ticker": "MNKD",
@@ -6252,16 +6252,16 @@
   "value": 238270480,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:22.702968+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:26.935634+00:00"
  },
  "GRRR": {
   "ticker": "GRRR",
-  "value": 27578506,
+  "value": 28615882,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:22.062609+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:25.665346+00:00"
  },
  "RYOJ": {
   "ticker": "RYOJ",
@@ -7017,11 +7017,11 @@
  },
  "CHGG": {
   "ticker": "CHGG",
-  "value": 101543715,
-  "status": "exact",
-  "source": "yahoo_float",
-  "as_of": "2026-11-10",
-  "expires": "2026-12-01T19:50:20.303658+00:00"
+  "value": 111169557,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:27.950018+00:00"
  },
  "TTEC": {
   "ticker": "TTEC",
@@ -8033,11 +8033,11 @@
  },
  "OSS": {
   "ticker": "OSS",
-  "value": 21992892,
-  "status": "exact",
-  "source": "yahoo_float",
-  "as_of": "2026-11-18",
-  "expires": "2026-12-09T20:42:34.560080+00:00"
+  "value": 25037445,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:28.248603+00:00"
  },
  "TSQ": {
   "ticker": "TSQ",
@@ -8252,8 +8252,8 @@
   "value": 109451571,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-20",
-  "expires": "2026-12-11T20:29:25.099803+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:27.937328+00:00"
  },
  "ONEG": {
   "ticker": "ONEG",
@@ -8564,8 +8564,8 @@
   "value": 2499835,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:21.157805+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:24.939139+00:00"
  },
  "OPTXW": {
   "ticker": "OPTXW",
@@ -8604,8 +8604,8 @@
   "value": 100855732,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:22.449412+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:26.936708+00:00"
  },
  "HNRG": {
   "ticker": "HNRG",
@@ -8625,11 +8625,11 @@
  },
  "FLNC": {
   "ticker": "FLNC",
-  "value": 143163588,
+  "value": 143295698,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:22.784667+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:27.146720+00:00"
  },
  "LYNX": {
   "ticker": "LYNX",
@@ -8641,19 +8641,19 @@
  },
  "SMR": {
   "ticker": "SMR",
-  "value": 410541392,
+  "value": 410568229,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:23.240481+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:27.666909+00:00"
  },
  "BEEM": {
   "ticker": "BEEM",
   "value": 24120334,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:23.000727+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:26.802061+00:00"
  },
  "DJTWW": {
   "ticker": "DJTWW",
@@ -9673,11 +9673,11 @@
  },
  "CGEM": {
   "ticker": "CGEM",
-  "value": 48766650,
-  "status": "exact",
-  "source": "yahoo_float",
-  "as_of": "2026-11-16",
-  "expires": "2026-12-07T22:13:08.402423+00:00"
+  "value": 64920924,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:28.206371+00:00"
  },
  "PSFE": {
   "ticker": "PSFE",
@@ -10316,8 +10316,8 @@
   "value": 94225945,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:21.159596+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:24.314557+00:00"
  },
  "GFAI": {
   "ticker": "GFAI",
@@ -10361,19 +10361,19 @@
  },
  "NRSN": {
   "ticker": "NRSN",
-  "value": 2493195,
+  "value": 3734795,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:21.161702+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:24.928047+00:00"
  },
  "ALGS": {
   "ticker": "ALGS",
   "value": 6248478,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:21.160717+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:24.312481+00:00"
  },
  "TOPP": {
   "ticker": "TOPP",
@@ -10388,32 +10388,32 @@
   "value": 15702943,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:21.610803+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:24.911167+00:00"
  },
  "BGDE": {
   "ticker": "BGDE",
   "value": 6419242,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:21.724197+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:25.534937+00:00"
  },
  "KYNB": {
   "ticker": "KYNB",
   "value": 4049985,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:21.749721+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:24.953705+00:00"
  },
  "BGLC": {
   "ticker": "BGLC",
   "value": 3493442,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:22.103547+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:24.969570+00:00"
  },
  "GPRO": {
   "ticker": "GPRO",
@@ -10436,16 +10436,16 @@
   "value": 1398871823,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:23.241937+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:28.156926+00:00"
  },
  "PYPD": {
   "ticker": "PYPD",
   "value": 21125704,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-11-25",
-  "expires": "2026-12-16T21:49:23.525502+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:27.699402+00:00"
  },
  "QUIK": {
   "ticker": "QUIK",
@@ -10884,8 +10884,8 @@
   "value": null,
   "status": "missing",
   "source": "none",
-  "as_of": "2026-12-16",
-  "expires": "2026-12-16T12:01:53.256001+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2026-12-18T00:03:26.456460+00:00"
  },
  "NTH": {
   "ticker": "NTH",
@@ -11324,8 +11324,8 @@
   "value": null,
   "status": "missing",
   "source": "none",
-  "as_of": "2026-12-16",
-  "expires": "2026-12-17T03:12:34.762434+00:00"
+  "as_of": "2026-12-17",
+  "expires": "2026-12-18T00:03:24.305441+00:00"
  },
  "NEXM": {
   "ticker": "NEXM",
@@ -11438,5 +11438,77 @@
   "source": "yahoo_shares_full",
   "as_of": "2026-12-16",
   "expires": "2027-01-06T21:12:37.766632+00:00"
+ },
+ "UONEK": {
+  "ticker": "UONEK",
+  "value": 4650132,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:24.315160+00:00"
+ },
+ "AGXI": {
+  "ticker": "AGXI",
+  "value": 32585808,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:24.304105+00:00"
+ },
+ "EUDA": {
+  "ticker": "EUDA",
+  "value": 2994325,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:24.313035+00:00"
+ },
+ "CALC": {
+  "ticker": "CALC",
+  "value": 6895149,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:25.015158+00:00"
+ },
+ "AQMS": {
+  "ticker": "AQMS",
+  "value": 3604464,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:25.523270+00:00"
+ },
+ "MLGO": {
+  "ticker": "MLGO",
+  "value": 10941519,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:26.374729+00:00"
+ },
+ "AGRZ": {
+  "ticker": "AGRZ",
+  "value": 1823400,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:27.339220+00:00"
+ },
+ "FINV": {
+  "ticker": "FINV",
+  "value": 236094002,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:28.030410+00:00"
+ },
+ "LRE": {
+  "ticker": "LRE",
+  "value": 13641901,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-17",
+  "expires": "2027-01-07T18:03:28.328918+00:00"
  }
 }
