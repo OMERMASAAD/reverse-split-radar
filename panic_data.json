@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-23T15:31:07.227335+00:00",
+ "updated_at": "2026-12-23T20:54:17.330382+00:00",
  "session_date": "2026-12-23",
- "master_count": 251,
- "master_built_on": "2026-12-22",
+ "master_count": 254,
+ "master_built_on": "2026-12-23",
  "universe_rules": {
   "price": [
    0.5,
@@ -16,13 +16,13 @@
  "purged": [],
  "diagnostics": {
   "funnel": {
-   "universe": 251,
-   "frames": 250,
-   "no_data": 109,
+   "universe": 254,
+   "frames": 253,
+   "no_data": 12,
    "stale": 7,
    "no_runup": 0,
    "weak_runup_volume": 0,
-   "no_drop": 0,
+   "no_drop": 1,
    "too_deep": 0,
    "monitored": 0,
    "near_low": 0,
@@ -38,8 +38,8 @@
    "sweep_watch": 0,
    "reclaim": 0,
    "liquidity_ok": 0,
-   "low_runup": 135,
-   "runup_ok": 134
+   "low_runup": 234,
+   "runup_ok": 234
   },
   "coverage_pct": 99.6
  },
@@ -514,16 +514,6 @@
   }
  ],
  "scan_log": [
-  {
-   "at": "2026-10-21T13:27:22.949424+00:00",
-   "ok": true,
-   "coverage_pct": 100.0,
-   "frames": 330,
-   "master": 330,
-   "items": 0,
-   "complete": 0,
-   "duration_s": 16.4
-  },
   {
    "at": "2026-10-21T18:11:50.265405+00:00",
    "ok": true,
@@ -1473,20 +1463,30 @@
    "items": 0,
    "complete": 0,
    "duration_s": 10.9
+  },
+  {
+   "at": "2026-12-23T20:54:17.330382+00:00",
+   "ok": true,
+   "coverage_pct": 99.6,
+   "frames": 253,
+   "master": 254,
+   "items": 0,
+   "complete": 0,
+   "duration_s": 10.7
   }
  ],
  "last_scan": {
-  "at": "2026-12-23T15:31:07.227335+00:00",
+  "at": "2026-12-23T20:54:17.330382+00:00",
   "ok": true,
   "coverage_pct": 99.6,
-  "frames": 250,
-  "master": 251,
+  "frames": 253,
+  "master": 254,
   "items": 0,
   "complete": 0,
-  "duration_s": 10.9
+  "duration_s": 10.7
  },
  "summary": {
-  "universe": 251,
+  "universe": 254,
   "monitored": 0,
   "complete": 0,
   "ready": 0,
@@ -1528,13 +1528,13 @@
    "early_strong": 0
   },
   "funnel": {
-   "universe": 251,
-   "frames": 250,
-   "no_data": 109,
+   "universe": 254,
+   "frames": 253,
+   "no_data": 12,
    "stale": 7,
    "no_runup": 0,
    "weak_runup_volume": 0,
-   "no_drop": 0,
+   "no_drop": 1,
    "too_deep": 0,
    "monitored": 0,
    "near_low": 0,
@@ -1550,21 +1550,21 @@
    "sweep_watch": 0,
    "reclaim": 0,
    "liquidity_ok": 0,
-   "low_runup": 135,
-   "runup_ok": 134
+   "low_runup": 234,
+   "runup_ok": 234
   },
   "coverage_pct": 99.6
  },
  "clock": {
-  "et_time": "10:31:07",
+  "et_time": "15:54:17",
   "et_date": "2026-12-23",
   "phase": "regular",
   "phase_label": "الجلسة الرسمية",
   "is_trading_day": true,
-  "minutes_to_close": 329,
-  "session_progress_pct": 15.6,
-  "next_scan_at": "2026-12-23T10:45:00-05:00",
-  "seconds_to_next_scan": 832
+  "minutes_to_close": 6,
+  "session_progress_pct": 98.5,
+  "next_scan_at": "2026-12-23T16:00:00-05:00",
+  "seconds_to_next_scan": 342
  },
  "uptime": {
   "runs": 96,
@@ -1572,9 +1572,9 @@
   "skipped": 0,
   "failed": 0,
   "ok_rate_pct": 100.0,
-  "avg_duration_s": 13.8,
-  "first_at": "2026-10-21T13:27:22.949424+00:00",
-  "last_at": "2026-12-23T15:31:07.227335+00:00"
+  "avg_duration_s": 13.7,
+  "first_at": "2026-10-21T18:11:50.265405+00:00",
+  "last_at": "2026-12-23T20:54:17.330382+00:00"
  },
  "rules": {
   "drop_max_pct": -30.0,
