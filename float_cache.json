@@ -9116,8 +9116,8 @@
   "value": 38764348,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-12-01",
-  "expires": "2026-12-22T02:22:14.334235+00:00"
+  "as_of": "2026-12-25",
+  "expires": "2027-01-15T18:49:12.350553+00:00"
  },
  "ZIP": {
   "ticker": "ZIP",
@@ -10708,8 +10708,8 @@
   "value": 134956710,
   "status": "bound",
   "source": "yahoo_shares_full",
-  "as_of": "2026-12-03",
-  "expires": "2026-12-24T15:08:35.554832+00:00"
+  "as_of": "2026-12-25",
+  "expires": "2027-01-15T18:49:12.348930+00:00"
  },
  "QUBT": {
   "ticker": "QUBT",
@@ -11750,5 +11750,13 @@
   "source": "yahoo_shares_full",
   "as_of": "2026-12-24",
   "expires": "2027-01-14T18:53:23.284690+00:00"
+ },
+ "EFOI": {
+  "ticker": "EFOI",
+  "value": 6369222,
+  "status": "bound",
+  "source": "yahoo_shares_full",
+  "as_of": "2026-12-25",
+  "expires": "2027-01-15T18:49:12.346170+00:00"
  }
 }
