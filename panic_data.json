@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T00:55:40.288196+00:00",
- "session_date": "2026-12-25",
+ "updated_at": "2026-12-28T18:34:20.888594+00:00",
+ "session_date": "2026-12-28",
  "master_count": 250,
  "master_built_on": "2026-12-25",
  "universe_rules": {
@@ -17,9 +17,9 @@
  "diagnostics": {
   "funnel": {
    "universe": 250,
-   "frames": 248,
-   "no_data": 3,
-   "stale": 247,
+   "frames": 249,
+   "no_data": 16,
+   "stale": 20,
    "no_runup": 0,
    "weak_runup_volume": 0,
    "no_drop": 0,
@@ -38,9 +38,10 @@
    "sweep_watch": 0,
    "reclaim": 0,
    "liquidity_ok": 0,
-   "runup_ok": 0
+   "low_runup": 214,
+   "runup_ok": 213
   },
-  "coverage_pct": 99.2
+  "coverage_pct": 99.6
  },
  "alerts": [
   {
@@ -512,16 +513,6 @@
   }
  ],
  "scan_log": [
-  {
-   "at": "2026-10-23T13:05:30.925072+00:00",
-   "ok": true,
-   "coverage_pct": 99.7,
-   "frames": 313,
-   "master": 314,
-   "items": 0,
-   "complete": 0,
-   "duration_s": 18.2
-  },
   {
    "at": "2026-10-23T17:53:14.437225+00:00",
    "ok": true,
@@ -1471,17 +1462,27 @@
    "items": 0,
    "complete": 0,
    "duration_s": 10.0
+  },
+  {
+   "at": "2026-12-28T18:34:20.888594+00:00",
+   "ok": true,
+   "coverage_pct": 99.6,
+   "frames": 249,
+   "master": 250,
+   "items": 0,
+   "complete": 0,
+   "duration_s": 11.9
   }
  ],
  "last_scan": {
-  "at": "2026-12-26T00:55:40.288196+00:00",
+  "at": "2026-12-28T18:34:20.888594+00:00",
   "ok": true,
-  "coverage_pct": 99.2,
-  "frames": 248,
+  "coverage_pct": 99.6,
+  "frames": 249,
   "master": 250,
   "items": 0,
   "complete": 0,
-  "duration_s": 10.0
+  "duration_s": 11.9
  },
  "summary": {
   "universe": 250,
@@ -1527,9 +1528,9 @@
   },
   "funnel": {
    "universe": 250,
-   "frames": 248,
-   "no_data": 3,
-   "stale": 247,
+   "frames": 249,
+   "no_data": 16,
+   "stale": 20,
    "no_runup": 0,
    "weak_runup_volume": 0,
    "no_drop": 0,
@@ -1548,20 +1549,21 @@
    "sweep_watch": 0,
    "reclaim": 0,
    "liquidity_ok": 0,
-   "runup_ok": 0
+   "low_runup": 214,
+   "runup_ok": 213
   },
-  "coverage_pct": 99.2
+  "coverage_pct": 99.6
  },
  "clock": {
-  "et_time": "19:55:40",
-  "et_date": "2026-12-25",
-  "phase": "after_hours",
-  "phase_label": "ما بعد الإغلاق",
+  "et_time": "13:34:20",
+  "et_date": "2026-12-28",
+  "phase": "regular",
+  "phase_label": "الجلسة الرسمية",
   "is_trading_day": true,
-  "minutes_to_close": null,
-  "session_progress_pct": null,
-  "next_scan_at": "2026-12-25T20:00:00-05:00",
-  "seconds_to_next_scan": 259
+  "minutes_to_close": 146,
+  "session_progress_pct": 62.6,
+  "next_scan_at": "2026-12-28T13:45:00-05:00",
+  "seconds_to_next_scan": 639
  },
  "uptime": {
   "runs": 96,
@@ -1570,8 +1572,8 @@
   "failed": 0,
   "ok_rate_pct": 100.0,
   "avg_duration_s": 12.8,
-  "first_at": "2026-10-23T13:05:30.925072+00:00",
-  "last_at": "2026-12-26T00:55:40.288196+00:00"
+  "first_at": "2026-10-23T17:53:14.437225+00:00",
+  "last_at": "2026-12-28T18:34:20.888594+00:00"
  },
  "rules": {
   "drop_max_pct": -30.0,
