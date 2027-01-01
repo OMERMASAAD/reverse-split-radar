@@ -1,8 +1,8 @@
 {
- "built_on": "2026-12-31",
- "built_at": "2026-12-31T19:54:20.470235+00:00",
- "count": 249,
- "confirmed": 129,
+ "built_on": "2027-01-01",
+ "built_at": "2027-01-01T19:55:22.613011+00:00",
+ "count": 248,
+ "confirmed": 128,
  "unverified": 120,
  "reverse_split_tagged": 92,
  "rules": {
@@ -16,9 +16,9 @@
  },
  "tickers": [
   {
-   "price": 6.436,
-   "avg_vol": 1348995,
-   "range_pct": 87.7,
+   "price": 5.83,
+   "avg_vol": 1447766,
+   "range_pct": 88.0,
    "rally_pct": 16621.3,
    "last_close_date": "2026-12-31",
    "ticker": "JEM",
@@ -32,8 +32,8 @@
    "company": "707 Cayman Holdings Ltd."
   },
   {
-   "price": 1.305,
-   "avg_vol": 15325844,
+   "price": 1.28,
+   "avg_vol": 15326595,
    "range_pct": 65.0,
    "rally_pct": 11488.2,
    "last_close_date": "2026-12-31",
@@ -44,9 +44,9 @@
    "reverse_split": false
   },
   {
-   "price": 4.655,
-   "avg_vol": 3922872,
-   "range_pct": 42.3,
+   "price": 4.51,
+   "avg_vol": 3923020,
+   "range_pct": 42.4,
    "rally_pct": 367.8,
    "last_close_date": "2026-12-31",
    "ticker": "YAAS",
@@ -60,10 +60,10 @@
    "company": "Youxin Technology Ltd."
   },
   {
-   "price": 0.688,
-   "avg_vol": 10374478,
-   "range_pct": 32.5,
-   "rally_pct": 6788.2,
+   "price": 0.6,
+   "avg_vol": 11081120,
+   "range_pct": 32.9,
+   "rally_pct": 6793.2,
    "last_close_date": "2026-12-31",
    "ticker": "WFF",
    "float": 1973631,
@@ -72,13 +72,13 @@
    "reverse_split": false
   },
   {
-   "price": 3.711,
-   "avg_vol": 12613804,
+   "price": 3.87,
+   "avg_vol": 12616735,
    "range_pct": 31.4,
    "rally_pct": 894.3,
    "last_close_date": "2026-12-31",
    "ticker": "JUNS",
-   "float": 1318521,
+   "float": 1580901,
    "float_status": "bound",
    "float_source": "yahoo_shares_full",
    "reverse_split": true,
@@ -88,9 +88,9 @@
    "company": "Jupiter Neurosciences Inc"
   },
   {
-   "price": 2.6,
-   "avg_vol": 6458200,
-   "range_pct": 30.6,
+   "price": 2.45,
+   "avg_vol": 6462745,
+   "range_pct": 30.7,
    "rally_pct": 525.8,
    "last_close_date": "2026-12-31",
    "ticker": "NWGL",
@@ -100,8 +100,8 @@
    "reverse_split": false
   },
   {
-   "price": 2.43,
-   "avg_vol": 661744,
+   "price": 2.49,
+   "avg_vol": 665420,
    "range_pct": 28.6,
    "rally_pct": 253.1,
    "last_close_date": "2026-12-31",
@@ -112,8 +112,8 @@
    "reverse_split": false
   },
   {
-   "price": 0.8,
-   "avg_vol": 205218,
+   "price": 0.77,
+   "avg_vol": 206545,
    "range_pct": 28.3,
    "rally_pct": 152.3,
    "last_close_date": "2026-12-31",
@@ -125,7 +125,7 @@
   },
   {
    "price": 2.29,
-   "avg_vol": 2721130,
+   "avg_vol": 2723508,
    "range_pct": 28.2,
    "rally_pct": 144.8,
    "last_close_date": "2026-12-31",
@@ -140,8 +140,8 @@
    "company": "Virax Biolabs Group Ltd."
   },
   {
-   "price": 1.915,
-   "avg_vol": 10334862,
+   "price": 1.94,
+   "avg_vol": 10342440,
    "range_pct": 28.1,
    "rally_pct": 1196.3,
    "last_close_date": "2026-12-31",
@@ -156,8 +156,20 @@
    "company": "Cloudastructure Inc"
   },
   {
-   "price": 2.06,
-   "avg_vol": 1396101,
+   "price": 0.58,
+   "avg_vol": 4829785,
+   "range_pct": 27.6,
+   "rally_pct": 662.7,
+   "last_close_date": "2026-12-31",
+   "ticker": "CODX",
+   "float": 521779,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 2.14,
+   "avg_vol": 1397090,
    "range_pct": 27.6,
    "rally_pct": 1002.1,
    "last_close_date": "2026-12-31",
@@ -168,8 +180,8 @@
    "reverse_split": false
   },
   {
-   "price": 2.15,
-   "avg_vol": 1045875,
+   "price": 2.12,
+   "avg_vol": 1050572,
    "range_pct": 27.5,
    "rally_pct": 878.8,
    "last_close_date": "2026-12-31",
@@ -184,8 +196,8 @@
    "company": "Faraday Future Intelligent Electric Inc"
   },
   {
-   "price": 2.1,
-   "avg_vol": 124823,
+   "price": 2.13,
+   "avg_vol": 124855,
    "range_pct": 26.2,
    "rally_pct": 406.0,
    "last_close_date": "2026-12-31",
@@ -200,9 +212,9 @@
    "company": "Neo-concept International Group Holdings Ltd."
   },
   {
-   "price": 1.01,
-   "avg_vol": 1474328,
-   "range_pct": 25.9,
+   "price": 1.02,
+   "avg_vol": 1474685,
+   "range_pct": 26.0,
    "rally_pct": 115.4,
    "last_close_date": "2026-12-31",
    "ticker": "PASW",
@@ -212,13 +224,13 @@
    "reverse_split": false
   },
   {
-   "price": 0.577,
-   "avg_vol": 3600651,
+   "price": 0.59,
+   "avg_vol": 3602230,
    "range_pct": 25.5,
    "rally_pct": 393.0,
    "last_close_date": "2026-12-31",
    "ticker": "NXL",
-   "float": 1236560,
+   "float": 1536560,
    "float_status": "bound",
    "float_source": "yahoo_shares_full",
    "reverse_split": true,
@@ -228,8 +240,20 @@
    "company": "Nexalin Technology Inc"
   },
   {
-   "price": 2.239,
-   "avg_vol": 7309514,
+   "price": 1.02,
+   "avg_vol": 1585865,
+   "range_pct": 25.3,
+   "rally_pct": 494.7,
+   "last_close_date": "2026-12-31",
+   "ticker": "GDHG",
+   "float": 931199,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 2.25,
+   "avg_vol": 7312000,
    "range_pct": 25.2,
    "rally_pct": 315.4,
    "last_close_date": "2026-12-31",
@@ -244,21 +268,33 @@
    "company": "Eshallgo Inc"
   },
   {
-   "price": 1.07,
-   "avg_vol": 1585045,
-   "range_pct": 25.1,
-   "rally_pct": 494.7,
+   "price": 0.627,
+   "avg_vol": 949471,
+   "range_pct": 24.7,
+   "rally_pct": 539.3,
    "last_close_date": "2026-12-31",
-   "ticker": "GDHG",
-   "float": 931199,
+   "ticker": "SRTM",
+   "float": 537160,
    "float_status": "bound",
    "float_source": "yahoo_shares_full",
    "reverse_split": false
   },
   {
-   "price": 0.869,
-   "avg_vol": 16917985,
-   "range_pct": 24.4,
+   "price": 1.25,
+   "avg_vol": 3149150,
+   "range_pct": 24.6,
+   "rally_pct": 295.3,
+   "last_close_date": "2026-12-31",
+   "ticker": "BDRX",
+   "float": 524240,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.901,
+   "avg_vol": 16920350,
+   "range_pct": 24.5,
    "rally_pct": 13378.3,
    "last_close_date": "2026-12-31",
    "ticker": "RUBI",
@@ -272,9 +308,9 @@
    "company": "Rubico Inc"
   },
   {
-   "price": 1.352,
-   "avg_vol": 889009,
-   "range_pct": 24.3,
+   "price": 1.37,
+   "avg_vol": 889570,
+   "range_pct": 24.4,
    "rally_pct": 4642.9,
    "last_close_date": "2026-12-31",
    "ticker": "ZCMD",
@@ -288,32 +324,8 @@
    "company": "Zhongchao Inc"
   },
   {
-   "price": 0.672,
-   "avg_vol": 944981,
-   "range_pct": 24.2,
-   "rally_pct": 493.6,
-   "last_close_date": "2026-12-31",
-   "ticker": "SRTM",
-   "float": 537160,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.43,
-   "avg_vol": 3145327,
-   "range_pct": 23.8,
-   "rally_pct": 295.3,
-   "last_close_date": "2026-12-31",
-   "ticker": "BDRX",
-   "float": 524240,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.08,
-   "avg_vol": 1412325,
+   "price": 1.1,
+   "avg_vol": 1412728,
    "range_pct": 23.8,
    "rally_pct": 576.5,
    "last_close_date": "2026-12-31",
@@ -328,9 +340,9 @@
    "company": "J-star Holding Co Ltd."
   },
   {
-   "price": 0.7,
-   "avg_vol": 549992,
-   "range_pct": 22.8,
+   "price": 0.681,
+   "avg_vol": 550843,
+   "range_pct": 22.9,
    "rally_pct": 325.3,
    "last_close_date": "2026-12-31",
    "ticker": "FRGT",
@@ -344,8 +356,8 @@
    "company": "Freight Technologies Inc"
   },
   {
-   "price": 1.784,
-   "avg_vol": 123184,
+   "price": 1.77,
+   "avg_vol": 123458,
    "range_pct": 22.7,
    "rally_pct": 269.2,
    "last_close_date": "2026-12-31",
@@ -356,9 +368,21 @@
    "reverse_split": false
   },
   {
-   "price": 1.76,
-   "avg_vol": 448096,
-   "range_pct": 22.7,
+   "price": 2.62,
+   "avg_vol": 218948,
+   "range_pct": 22.6,
+   "rally_pct": 522.4,
+   "last_close_date": "2026-12-31",
+   "ticker": "AZI",
+   "float": 1350449,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.86,
+   "avg_vol": 448739,
+   "range_pct": 22.6,
    "rally_pct": 298.6,
    "last_close_date": "2026-12-31",
    "ticker": "SEGG",
@@ -372,20 +396,8 @@
    "company": "Sports Entertainment Gaming Global Corp"
   },
   {
-   "price": 2.555,
-   "avg_vol": 218856,
-   "range_pct": 22.6,
-   "rally_pct": 522.4,
-   "last_close_date": "2026-12-31",
-   "ticker": "AZI",
-   "float": 1350449,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 6.085,
-   "avg_vol": 3151945,
+   "price": 6.06,
+   "avg_vol": 3157175,
    "range_pct": 22.5,
    "rally_pct": 498.1,
    "last_close_date": "2026-12-31",
@@ -400,8 +412,8 @@
    "company": "Singularity Future Technology Ltd."
   },
   {
-   "price": 1.756,
-   "avg_vol": 1313974,
+   "price": 1.77,
+   "avg_vol": 1314195,
    "range_pct": 22.3,
    "rally_pct": 262.8,
    "last_close_date": "2026-12-31",
@@ -416,8 +428,8 @@
    "company": "Creative Global Technology Holdings Ltd."
   },
   {
-   "price": 3.34,
-   "avg_vol": 612405,
+   "price": 3.31,
+   "avg_vol": 612475,
    "range_pct": 22.0,
    "rally_pct": 376.6,
    "last_close_date": "2026-12-31",
@@ -432,8 +444,24 @@
    "company": "Ezgo Technologies Ltd."
   },
   {
-   "price": 1.807,
-   "avg_vol": 470145,
+   "price": 1.18,
+   "avg_vol": 2581884,
+   "range_pct": 22.0,
+   "rally_pct": 205.5,
+   "last_close_date": "2026-12-31",
+   "ticker": "JDZG",
+   "float": 604910,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": true,
+   "split_date": "2026-06-01",
+   "split_ratio": "10:1 Reverse split",
+   "days_since_split": 130,
+   "company": "Jiade Ltd."
+  },
+  {
+   "price": 1.83,
+   "avg_vol": 470710,
    "range_pct": 21.8,
    "rally_pct": 231.8,
    "last_close_date": "2026-12-31",
@@ -448,8 +476,24 @@
    "company": "Boxlight Corp"
   },
   {
-   "price": 6.9,
-   "avg_vol": 514246,
+   "price": 8.22,
+   "avg_vol": 332790,
+   "range_pct": 21.6,
+   "rally_pct": 176.7,
+   "last_close_date": "2026-12-31",
+   "ticker": "NCT",
+   "float": 3895462,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": true,
+   "split_date": "2026-09-17",
+   "split_ratio": "25:1 Reverse split",
+   "days_since_split": 22,
+   "company": "Intercont (cayman) Ltd."
+  },
+  {
+   "price": 6.56,
+   "avg_vol": 515185,
    "range_pct": 21.6,
    "rally_pct": 243.1,
    "last_close_date": "2026-12-31",
@@ -464,8 +508,8 @@
    "company": "U Power Ltd."
   },
   {
-   "price": 1.07,
-   "avg_vol": 1189655,
+   "price": 1.03,
+   "avg_vol": 1190015,
    "range_pct": 21.4,
    "rally_pct": 265.8,
    "last_close_date": "2026-12-31",
@@ -480,10 +524,10 @@
    "company": "Jianzhi Education Technology Group Co Ltd."
   },
   {
-   "price": 0.95,
-   "avg_vol": 150602,
-   "range_pct": 21.3,
-   "rally_pct": 288.9,
+   "price": 1.03,
+   "avg_vol": 152755,
+   "range_pct": 21.2,
+   "rally_pct": 289.0,
    "last_close_date": "2026-12-31",
    "ticker": "UZX",
    "float": 3557587,
@@ -496,36 +540,8 @@
    "company": "Linkage Global Inc"
   },
   {
-   "price": 8.79,
-   "avg_vol": 332641,
-   "range_pct": 21.2,
-   "rally_pct": 176.7,
-   "last_close_date": "2026-12-31",
-   "ticker": "NCT",
-   "float": 3895462,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": true,
-   "split_date": "2026-09-17",
-   "split_ratio": "25:1 Reverse split",
-   "days_since_split": 22,
-   "company": "Intercont (cayman) Ltd."
-  },
-  {
-   "price": 4.55,
-   "avg_vol": 299676,
-   "range_pct": 21.0,
-   "rally_pct": 356.8,
-   "last_close_date": "2026-12-31",
-   "ticker": "EUDA",
-   "float": 2994325,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 0.553,
-   "avg_vol": 326196,
+   "price": 0.563,
+   "avg_vol": 327060,
    "range_pct": 21.0,
    "rally_pct": 751.6,
    "last_close_date": "2026-12-31",
@@ -536,8 +552,32 @@
    "reverse_split": false
   },
   {
-   "price": 1.07,
-   "avg_vol": 5430508,
+   "price": 4.75,
+   "avg_vol": 299800,
+   "range_pct": 20.9,
+   "rally_pct": 356.8,
+   "last_close_date": "2026-12-31",
+   "ticker": "EUDA",
+   "float": 2994325,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 2.53,
+   "avg_vol": 1939084,
+   "range_pct": 20.8,
+   "rally_pct": 266.7,
+   "last_close_date": "2026-12-31",
+   "ticker": "APVO",
+   "float": 3589923,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.12,
+   "avg_vol": 5430570,
    "range_pct": 20.8,
    "rally_pct": 200.0,
    "last_close_date": "2026-12-31",
@@ -548,8 +588,8 @@
    "reverse_split": false
   },
   {
-   "price": 2.05,
-   "avg_vol": 2307030,
+   "price": 2.11,
+   "avg_vol": 2339750,
    "range_pct": 20.5,
    "rally_pct": 425.9,
    "last_close_date": "2026-12-31",
@@ -564,21 +604,9 @@
    "company": "Veea Inc"
   },
   {
-   "price": 2.76,
-   "avg_vol": 1815732,
-   "range_pct": 20.3,
-   "rally_pct": 266.7,
-   "last_close_date": "2026-12-31",
-   "ticker": "APVO",
-   "float": 3589923,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
    "price": 2.72,
-   "avg_vol": 555433,
-   "range_pct": 20.2,
+   "avg_vol": 555477,
+   "range_pct": 20.3,
    "rally_pct": 436.6,
    "last_close_date": "2026-12-31",
    "ticker": "IZM",
@@ -592,8 +620,8 @@
    "company": "Iczoom Group Inc"
   },
   {
-   "price": 1.09,
-   "avg_vol": 2499682,
+   "price": 1.13,
+   "avg_vol": 2502410,
    "range_pct": 20.2,
    "rally_pct": 201.0,
    "last_close_date": "2026-12-31",
@@ -608,10 +636,10 @@
    "company": "Sadot Group Inc"
   },
   {
-   "price": 0.545,
-   "avg_vol": 294267,
-   "range_pct": 19.5,
-   "rally_pct": 350.7,
+   "price": 0.579,
+   "avg_vol": 301700,
+   "range_pct": 20.0,
+   "rally_pct": 351.1,
    "last_close_date": "2026-12-31",
    "ticker": "AGRZ",
    "float": 1823400,
@@ -624,8 +652,8 @@
    "company": "Agroz Inc"
   },
   {
-   "price": 0.728,
-   "avg_vol": 5329908,
+   "price": 0.75,
+   "avg_vol": 5340110,
    "range_pct": 19.5,
    "rally_pct": 429.2,
    "last_close_date": "2026-12-31",
@@ -640,8 +668,8 @@
    "company": "Akanda Corp"
   },
   {
-   "price": 2.53,
-   "avg_vol": 120842,
+   "price": 2.55,
+   "avg_vol": 121104,
    "range_pct": 19.5,
    "rally_pct": 309.7,
    "last_close_date": "2026-12-31",
@@ -652,21 +680,9 @@
    "reverse_split": false
   },
   {
-   "price": 1.165,
-   "avg_vol": 12170168,
+   "price": 1.64,
+   "avg_vol": 6452200,
    "range_pct": 19.4,
-   "rally_pct": 179.8,
-   "last_close_date": "2026-12-31",
-   "ticker": "MOBX",
-   "float": 3378081,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.71,
-   "avg_vol": 6432538,
-   "range_pct": 19.3,
    "rally_pct": 207.6,
    "last_close_date": "2026-12-31",
    "ticker": "CYCU",
@@ -680,8 +696,20 @@
    "company": "Cycurion Inc"
   },
   {
-   "price": 1.435,
-   "avg_vol": 4186497,
+   "price": 1.16,
+   "avg_vol": 12172510,
+   "range_pct": 19.4,
+   "rally_pct": 179.8,
+   "last_close_date": "2026-12-31",
+   "ticker": "MOBX",
+   "float": 3378081,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.38,
+   "avg_vol": 4212115,
    "range_pct": 19.3,
    "rally_pct": 325.0,
    "last_close_date": "2026-12-31",
@@ -692,21 +720,9 @@
    "reverse_split": false
   },
   {
-   "price": 3.87,
-   "avg_vol": 556116,
+   "price": 0.877,
+   "avg_vol": 281775,
    "range_pct": 19.3,
-   "rally_pct": 1756.0,
-   "last_close_date": "2026-12-31",
-   "ticker": "ZTG",
-   "float": 2007276,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 0.905,
-   "avg_vol": 280460,
-   "range_pct": 19.2,
    "rally_pct": 287.8,
    "last_close_date": "2026-12-31",
    "ticker": "SKYA",
@@ -716,9 +732,21 @@
    "reverse_split": false
   },
   {
-   "price": 1.0,
-   "avg_vol": 7076816,
-   "range_pct": 19.0,
+   "price": 0.508,
+   "avg_vol": 3940500,
+   "range_pct": 19.1,
+   "rally_pct": 638.3,
+   "last_close_date": "2026-12-31",
+   "ticker": "AUUD",
+   "float": 501051,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.03,
+   "avg_vol": 7283755,
+   "range_pct": 18.9,
    "rally_pct": 176.7,
    "last_close_date": "2026-12-31",
    "ticker": "VIVK",
@@ -732,8 +760,8 @@
    "company": "Vivakor Inc"
   },
   {
-   "price": 0.852,
-   "avg_vol": 654628,
+   "price": 0.861,
+   "avg_vol": 655865,
    "range_pct": 18.8,
    "rally_pct": 246.5,
    "last_close_date": "2026-12-31",
@@ -748,10 +776,10 @@
    "company": "Fitness Champs Holdings Ltd."
   },
   {
-   "price": 2.396,
-   "avg_vol": 408698,
+   "price": 2.35,
+   "avg_vol": 409055,
    "range_pct": 18.7,
-   "rally_pct": 548.5,
+   "rally_pct": 555.1,
    "last_close_date": "2026-12-31",
    "ticker": "MIRA",
    "float": 700368,
@@ -760,10 +788,10 @@
    "reverse_split": false
   },
   {
-   "price": 4.225,
-   "avg_vol": 229640,
-   "range_pct": 18.6,
-   "rally_pct": 163.2,
+   "price": 4.165,
+   "avg_vol": 232605,
+   "range_pct": 18.7,
+   "rally_pct": 167.4,
    "last_close_date": "2026-12-31",
    "ticker": "SMXT",
    "float": 4742167,
@@ -776,8 +804,36 @@
    "company": "Solarmax Technology Inc"
   },
   {
-   "price": 3.53,
-   "avg_vol": 115564,
+   "price": 5.9,
+   "avg_vol": 144745,
+   "range_pct": 18.4,
+   "rally_pct": 125.4,
+   "last_close_date": "2026-12-31",
+   "ticker": "ARAY",
+   "float": 3000000,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.02,
+   "avg_vol": 2537080,
+   "range_pct": 18.3,
+   "rally_pct": 171.8,
+   "last_close_date": "2026-12-31",
+   "ticker": "CLDI",
+   "float": 3449184,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": true,
+   "split_date": "2026-07-31",
+   "split_ratio": "16:1 Reverse split",
+   "days_since_split": 70,
+   "company": "Calidi Biotherapeutics Inc"
+  },
+  {
+   "price": 3.639,
+   "avg_vol": 115658,
    "range_pct": 18.3,
    "rally_pct": 78.5,
    "last_close_date": "2026-12-31",
@@ -788,21 +844,9 @@
    "reverse_split": false
   },
   {
-   "price": 6.24,
-   "avg_vol": 143154,
-   "range_pct": 18.1,
-   "rally_pct": 125.4,
-   "last_close_date": "2026-12-31",
-   "ticker": "ARAY",
-   "float": 3000000,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 0.905,
-   "avg_vol": 223166,
-   "range_pct": 18.1,
+   "price": 0.911,
+   "avg_vol": 223995,
+   "range_pct": 18.2,
    "rally_pct": 204.2,
    "last_close_date": "2026-12-31",
    "ticker": "ONCO",
@@ -816,8 +860,8 @@
    "company": "Onconetix Inc"
   },
   {
-   "price": 0.793,
-   "avg_vol": 4634640,
+   "price": 0.809,
+   "avg_vol": 4635165,
    "range_pct": 18.0,
    "rally_pct": 151.7,
    "last_close_date": "2026-12-31",
@@ -832,24 +876,24 @@
    "company": "Change Agents Corporation"
   },
   {
-   "price": 1.11,
-   "avg_vol": 2531554,
+   "price": 3.27,
+   "avg_vol": 1236550,
    "range_pct": 18.0,
-   "rally_pct": 171.8,
+   "rally_pct": 273.5,
    "last_close_date": "2026-12-31",
-   "ticker": "CLDI",
-   "float": 3449184,
+   "ticker": "CPOP",
+   "float": 1707953,
    "float_status": "bound",
    "float_source": "yahoo_shares_full",
    "reverse_split": true,
-   "split_date": "2026-07-31",
-   "split_ratio": "16:1 Reverse split",
-   "days_since_split": 70,
-   "company": "Calidi Biotherapeutics Inc"
+   "split_date": "2026-09-14",
+   "split_ratio": "15:1 Reverse split",
+   "days_since_split": 25,
+   "company": "Pop Culture Group Co Ltd."
   },
   {
-   "price": 1.54,
-   "avg_vol": 6015671,
+   "price": 1.51,
+   "avg_vol": 6016910,
    "range_pct": 18.0,
    "rally_pct": 145.1,
    "last_close_date": "2026-12-31",
@@ -864,25 +908,25 @@
    "company": "Valion Bio Inc"
   },
   {
-   "price": 3.451,
-   "avg_vol": 1127336,
-   "range_pct": 17.7,
-   "rally_pct": 273.5,
+   "price": 0.61,
+   "avg_vol": 1135593,
+   "range_pct": 17.9,
+   "rally_pct": 173.3,
    "last_close_date": "2026-12-31",
-   "ticker": "CPOP",
-   "float": 1707953,
+   "ticker": "DCX",
+   "float": 1354888,
    "float_status": "bound",
    "float_source": "yahoo_shares_full",
    "reverse_split": true,
-   "split_date": "2026-09-14",
-   "split_ratio": "15:1 Reverse split",
-   "days_since_split": 25,
-   "company": "Pop Culture Group Co Ltd."
+   "split_date": "2026-09-28",
+   "split_ratio": "160:1 Reverse split",
+   "days_since_split": 11,
+   "company": "Digital Currency X Technology Inc"
   },
   {
-   "price": 2.63,
-   "avg_vol": 924267,
-   "range_pct": 17.7,
+   "price": 2.725,
+   "avg_vol": 924345,
+   "range_pct": 17.9,
    "rally_pct": 2881.0,
    "last_close_date": "2026-12-31",
    "ticker": "MTEK",
@@ -892,21 +936,9 @@
    "reverse_split": false
   },
   {
-   "price": 1.245,
-   "avg_vol": 2704760,
+   "price": 3.24,
+   "avg_vol": 240755,
    "range_pct": 17.6,
-   "rally_pct": 149.0,
-   "last_close_date": "2026-12-31",
-   "ticker": "LICN",
-   "float": 338268,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 3.36,
-   "avg_vol": 240293,
-   "range_pct": 17.5,
    "rally_pct": 181.5,
    "last_close_date": "2026-12-31",
    "ticker": "CHSN",
@@ -920,8 +952,24 @@
    "company": "Chanson International Holding"
   },
   {
-   "price": 0.523,
-   "avg_vol": 4229271,
+   "price": 0.56,
+   "avg_vol": 922425,
+   "range_pct": 17.6,
+   "rally_pct": 190.7,
+   "last_close_date": "2026-12-31",
+   "ticker": "IPDN",
+   "float": 1630015,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": true,
+   "split_date": "2026-09-14",
+   "split_ratio": "30:1 Reverse split",
+   "days_since_split": 25,
+   "company": "Professional Diversity Network Inc"
+  },
+  {
+   "price": 0.531,
+   "avg_vol": 4230280,
    "range_pct": 17.5,
    "rally_pct": 195.6,
    "last_close_date": "2026-12-31",
@@ -936,24 +984,8 @@
    "company": "Elong Power Holding Ltd."
   },
   {
-   "price": 0.563,
-   "avg_vol": 921276,
-   "range_pct": 17.5,
-   "rally_pct": 190.7,
-   "last_close_date": "2026-12-31",
-   "ticker": "IPDN",
-   "float": 1630015,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": true,
-   "split_date": "2026-09-14",
-   "split_ratio": "30:1 Reverse split",
-   "days_since_split": 25,
-   "company": "Professional Diversity Network Inc"
-  },
-  {
-   "price": 5.03,
-   "avg_vol": 727917,
+   "price": 5.01,
+   "avg_vol": 728310,
    "range_pct": 17.5,
    "rally_pct": 136.5,
    "last_close_date": "2026-12-31",
@@ -968,10 +1000,22 @@
    "company": "Jaguar Health Inc"
   },
   {
-   "price": 1.097,
-   "avg_vol": 4448838,
+   "price": 1.25,
+   "avg_vol": 2715255,
    "range_pct": 17.5,
-   "rally_pct": 567.8,
+   "rally_pct": 149.0,
+   "last_close_date": "2026-12-31",
+   "ticker": "LICN",
+   "float": 338268,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.11,
+   "avg_vol": 943787,
+   "range_pct": 17.5,
+   "rally_pct": 264.0,
    "last_close_date": "2026-12-31",
    "ticker": "WHLR",
    "float": 3017853,
@@ -980,24 +1024,20 @@
    "reverse_split": false
   },
   {
-   "price": 0.575,
-   "avg_vol": 1131630,
-   "range_pct": 17.4,
-   "rally_pct": 173.3,
+   "price": 1.89,
+   "avg_vol": 10998865,
+   "range_pct": 17.5,
+   "rally_pct": 1304.5,
    "last_close_date": "2026-12-31",
-   "ticker": "DCX",
-   "float": 1354888,
+   "ticker": "ZYN",
+   "float": 523426,
    "float_status": "bound",
    "float_source": "yahoo_shares_full",
-   "reverse_split": true,
-   "split_date": "2026-09-28",
-   "split_ratio": "160:1 Reverse split",
-   "days_since_split": 11,
-   "company": "Digital Currency X Technology Inc"
+   "reverse_split": false
   },
   {
-   "price": 1.525,
-   "avg_vol": 3117713,
+   "price": 1.49,
+   "avg_vol": 3118035,
    "range_pct": 17.1,
    "rally_pct": 173.1,
    "last_close_date": "2026-12-31",
@@ -1008,20 +1048,8 @@
    "reverse_split": false
   },
   {
-   "price": 1.932,
-   "avg_vol": 10983912,
-   "range_pct": 17.1,
-   "rally_pct": 1304.5,
-   "last_close_date": "2026-12-31",
-   "ticker": "ZYN",
-   "float": 523426,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 3.59,
-   "avg_vol": 4705297,
+   "price": 3.69,
+   "avg_vol": 4705510,
    "range_pct": 16.8,
    "rally_pct": 259.1,
    "last_close_date": "2026-12-31",
@@ -1036,9 +1064,9 @@
    "company": "Propanc Biopharma Inc"
   },
   {
-   "price": 0.93,
-   "avg_vol": 10525522,
-   "range_pct": 16.5,
+   "price": 0.995,
+   "avg_vol": 10526250,
+   "range_pct": 16.7,
    "rally_pct": 434.8,
    "last_close_date": "2026-12-31",
    "ticker": "GNLN",
@@ -1048,9 +1076,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.59,
-   "avg_vol": 1922346,
-   "range_pct": 16.3,
+   "price": 0.591,
+   "avg_vol": 1922390,
+   "range_pct": 16.5,
    "rally_pct": 130.9,
    "last_close_date": "2026-12-31",
    "ticker": "BRNX",
@@ -1064,8 +1092,8 @@
    "company": "Brenx Ltd."
   },
   {
-   "price": 3.54,
-   "avg_vol": 3783977,
+   "price": 3.55,
+   "avg_vol": 3784315,
    "range_pct": 16.3,
    "rally_pct": 119.0,
    "last_close_date": "2026-12-31",
@@ -1080,20 +1108,8 @@
    "company": "Multisensor Ai Holdings Inc"
   },
   {
-   "price": 0.749,
-   "avg_vol": 302487,
-   "range_pct": 16.1,
-   "rally_pct": 240.4,
-   "last_close_date": "2026-12-31",
-   "ticker": "LOBO",
-   "float": 1444194,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 3.562,
-   "avg_vol": 585282,
+   "price": 3.67,
+   "avg_vol": 585363,
    "range_pct": 16.0,
    "rally_pct": 154.5,
    "last_close_date": "2026-12-31",
@@ -1104,21 +1120,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.545,
-   "avg_vol": 1993240,
-   "range_pct": 15.7,
-   "rally_pct": 145.1,
-   "last_close_date": "2026-12-31",
-   "ticker": "GVH",
-   "float": 4304176,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.561,
-   "avg_vol": 113541,
-   "range_pct": 15.7,
+   "price": 1.56,
+   "avg_vol": 115165,
+   "range_pct": 16.0,
    "rally_pct": 216.9,
    "last_close_date": "2026-12-31",
    "ticker": "HCWB",
@@ -1132,8 +1136,20 @@
    "company": "Hcw Biologics Inc"
   },
   {
-   "price": 0.784,
-   "avg_vol": 308129,
+   "price": 0.556,
+   "avg_vol": 1994070,
+   "range_pct": 15.7,
+   "rally_pct": 145.1,
+   "last_close_date": "2026-12-31",
+   "ticker": "GVH",
+   "float": 4304176,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.777,
+   "avg_vol": 309650,
    "range_pct": 15.6,
    "rally_pct": 83.3,
    "last_close_date": "2026-12-31",
@@ -1148,8 +1164,8 @@
    "company": "Gd Culture Group Ltd."
   },
   {
-   "price": 0.88,
-   "avg_vol": 1244725,
+   "price": 0.87,
+   "avg_vol": 1244775,
    "range_pct": 15.6,
    "rally_pct": 177.8,
    "last_close_date": "2026-12-31",
@@ -1164,21 +1180,9 @@
    "company": "Erayak Power Solution Group Inc"
   },
   {
-   "price": 1.151,
-   "avg_vol": 250668,
-   "range_pct": 15.4,
-   "rally_pct": 123.4,
-   "last_close_date": "2026-12-31",
-   "ticker": "CYAB",
-   "float": 1501633,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.85,
-   "avg_vol": 483687,
-   "range_pct": 15.4,
+   "price": 1.82,
+   "avg_vol": 484205,
+   "range_pct": 15.5,
    "rally_pct": 79.0,
    "last_close_date": "2026-12-31",
    "ticker": "KYNB",
@@ -1188,9 +1192,9 @@
    "reverse_split": false
   },
   {
-   "price": 4.43,
-   "avg_vol": 180466,
-   "range_pct": 15.4,
+   "price": 4.44,
+   "avg_vol": 180552,
+   "range_pct": 15.5,
    "rally_pct": 160.3,
    "last_close_date": "2026-12-31",
    "ticker": "LGHL",
@@ -1204,8 +1208,20 @@
    "company": "Lion Group Holding Ltd."
   },
   {
-   "price": 1.761,
-   "avg_vol": 302123,
+   "price": 1.2,
+   "avg_vol": 250735,
+   "range_pct": 15.4,
+   "rally_pct": 123.4,
+   "last_close_date": "2026-12-31",
+   "ticker": "CYAB",
+   "float": 1501633,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.79,
+   "avg_vol": 302365,
    "range_pct": 15.2,
    "rally_pct": 79.1,
    "last_close_date": "2026-12-31",
@@ -1220,8 +1236,8 @@
    "company": "Inno Holdings Inc"
   },
   {
-   "price": 5.158,
-   "avg_vol": 8354694,
+   "price": 5.15,
+   "avg_vol": 8448660,
    "range_pct": 15.1,
    "rally_pct": 337.0,
    "last_close_date": "2026-12-31",
@@ -1232,8 +1248,8 @@
    "reverse_split": false
   },
   {
-   "price": 5.925,
-   "avg_vol": 196141,
+   "price": 6.01,
+   "avg_vol": 197858,
    "range_pct": 15.0,
    "rally_pct": 121.9,
    "last_close_date": "2026-12-31",
@@ -1244,8 +1260,8 @@
    "reverse_split": false
   },
   {
-   "price": 1.305,
-   "avg_vol": 143845,
+   "price": 1.315,
+   "avg_vol": 143960,
    "range_pct": 15.0,
    "rally_pct": 81.4,
    "last_close_date": "2026-12-31",
@@ -1260,8 +1276,8 @@
    "company": "Tianci International Inc"
   },
   {
-   "price": 1.08,
-   "avg_vol": 250492,
+   "price": 1.04,
+   "avg_vol": 250642,
    "range_pct": 14.8,
    "rally_pct": 133.3,
    "last_close_date": "2026-12-31",
@@ -1276,9 +1292,9 @@
    "company": "Zeta Network Group"
   },
   {
-   "price": 1.944,
-   "avg_vol": 335518,
-   "range_pct": 14.6,
+   "price": 1.87,
+   "avg_vol": 336495,
+   "range_pct": 14.7,
    "rally_pct": 113.6,
    "last_close_date": "2026-12-31",
    "ticker": "PARA",
@@ -1292,9 +1308,9 @@
    "company": "Banzai International Inc"
   },
   {
-   "price": 0.825,
-   "avg_vol": 1573542,
-   "range_pct": 14.6,
+   "price": 0.81,
+   "avg_vol": 1574040,
+   "range_pct": 14.7,
    "rally_pct": 101.7,
    "last_close_date": "2026-12-31",
    "ticker": "SVRE",
@@ -1305,8 +1321,8 @@
   },
   {
    "price": 0.93,
-   "avg_vol": 398994,
-   "range_pct": 14.5,
+   "avg_vol": 441540,
+   "range_pct": 14.6,
    "rally_pct": 137.0,
    "last_close_date": "2026-12-31",
    "ticker": "CDTG",
@@ -1320,8 +1336,20 @@
    "company": "Cdt Environmental Technology Investment Holdings Ltd."
   },
   {
-   "price": 1.68,
-   "avg_vol": 791833,
+   "price": 0.8,
+   "avg_vol": 8482550,
+   "range_pct": 14.4,
+   "rally_pct": 132.7,
+   "last_close_date": "2026-12-31",
+   "ticker": "HIHO",
+   "float": 4626676,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.71,
+   "avg_vol": 792565,
    "range_pct": 14.3,
    "rally_pct": 125.0,
    "last_close_date": "2026-12-31",
@@ -1332,8 +1360,8 @@
    "reverse_split": false
   },
   {
-   "price": 0.612,
-   "avg_vol": 1841377,
+   "price": 0.62,
+   "avg_vol": 1856585,
    "range_pct": 14.2,
    "rally_pct": 135.1,
    "last_close_date": "2026-12-31",
@@ -1348,21 +1376,9 @@
    "company": "Autonomix Medical Inc"
   },
   {
-   "price": 0.795,
-   "avg_vol": 8482192,
+   "price": 1.48,
+   "avg_vol": 185255,
    "range_pct": 14.2,
-   "rally_pct": 132.7,
-   "last_close_date": "2026-12-31",
-   "ticker": "HIHO",
-   "float": 4626676,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.51,
-   "avg_vol": 162253,
-   "range_pct": 13.9,
    "rally_pct": null,
    "last_close_date": "2026-12-31",
    "ticker": "SNTI",
@@ -1372,8 +1388,24 @@
    "reverse_split": false
   },
   {
-   "price": 0.787,
-   "avg_vol": 562884,
+   "price": 2.12,
+   "avg_vol": 457165,
+   "range_pct": 14.1,
+   "rally_pct": 146.0,
+   "last_close_date": "2026-12-31",
+   "ticker": "APUS",
+   "float": 2197626,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": true,
+   "split_date": "2026-07-24",
+   "split_ratio": "10:1 Reverse split",
+   "days_since_split": 77,
+   "company": "Apimeds Pharmaceuticals Us Inc"
+  },
+  {
+   "price": 0.776,
+   "avg_vol": 563505,
    "range_pct": 13.8,
    "rally_pct": 96.6,
    "last_close_date": "2026-12-31",
@@ -1388,8 +1420,8 @@
    "company": "Nauticus Robotics Inc"
   },
   {
-   "price": 1.22,
-   "avg_vol": 274085,
+   "price": 1.26,
+   "avg_vol": 274725,
    "range_pct": 13.8,
    "rally_pct": 135.3,
    "last_close_date": "2026-12-31",
@@ -1404,24 +1436,8 @@
    "company": "Visionwave Holdings Inc"
   },
   {
-   "price": 2.035,
-   "avg_vol": 456862,
-   "range_pct": 13.7,
-   "rally_pct": 144.9,
-   "last_close_date": "2026-12-31",
-   "ticker": "APUS",
-   "float": 2197626,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": true,
-   "split_date": "2026-07-24",
-   "split_ratio": "10:1 Reverse split",
-   "days_since_split": 77,
-   "company": "Apimeds Pharmaceuticals Us Inc"
-  },
-  {
-   "price": 0.97,
-   "avg_vol": 696979,
+   "price": 0.958,
+   "avg_vol": 697150,
    "range_pct": 13.6,
    "rally_pct": 190.2,
    "last_close_date": "2026-12-31",
@@ -1436,8 +1452,8 @@
    "company": "Ofa Group"
   },
   {
-   "price": 1.211,
-   "avg_vol": 3581912,
+   "price": 1.24,
+   "avg_vol": 3581980,
    "range_pct": 13.4,
    "rally_pct": 65.8,
    "last_close_date": "2026-12-31",
@@ -1449,7 +1465,7 @@
   },
   {
    "price": 1.23,
-   "avg_vol": 2439193,
+   "avg_vol": 2439350,
    "range_pct": 13.4,
    "rally_pct": 88.2,
    "last_close_date": "2026-12-31",
@@ -1460,8 +1476,8 @@
    "reverse_split": false
   },
   {
-   "price": 1.01,
-   "avg_vol": 296741,
+   "price": 1.0,
+   "avg_vol": 297200,
    "range_pct": 13.3,
    "rally_pct": 162.6,
    "last_close_date": "2026-12-31",
@@ -1472,21 +1488,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.5,
-   "avg_vol": 1833776,
+   "price": 1.59,
+   "avg_vol": 224115,
    "range_pct": 13.2,
-   "rally_pct": 84.6,
-   "last_close_date": "2026-12-31",
-   "ticker": "DCOY",
-   "float": 2385282,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.595,
-   "avg_vol": 222547,
-   "range_pct": 13.1,
    "rally_pct": 99.5,
    "last_close_date": "2026-12-31",
    "ticker": "GTBP",
@@ -1500,9 +1504,9 @@
    "company": "Gt Biopharma Inc"
   },
   {
-   "price": 2.72,
-   "avg_vol": 976875,
-   "range_pct": 12.9,
+   "price": 2.6,
+   "avg_vol": 976950,
+   "range_pct": 13.0,
    "rally_pct": 142.9,
    "last_close_date": "2026-12-31",
    "ticker": "GIXI",
@@ -1512,21 +1516,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.502,
-   "avg_vol": 325156,
+   "price": 1.17,
+   "avg_vol": 615145,
    "range_pct": 12.9,
-   "rally_pct": 155.4,
-   "last_close_date": "2026-12-31",
-   "ticker": "LNKS",
-   "float": 1606613,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.2,
-   "avg_vol": 614808,
-   "range_pct": 12.8,
    "rally_pct": 77.7,
    "last_close_date": "2026-12-31",
    "ticker": "SCNX",
@@ -1540,8 +1532,8 @@
    "company": "Scienture Holdings Inc"
   },
   {
-   "price": 1.415,
-   "avg_vol": 180195,
+   "price": 1.39,
+   "avg_vol": 180539,
    "range_pct": 12.7,
    "rally_pct": 162.8,
    "last_close_date": "2026-12-31",
@@ -1556,8 +1548,20 @@
    "company": "22nd Century Group Inc"
   },
   {
-   "price": 1.91,
-   "avg_vol": 188124,
+   "price": 0.95,
+   "avg_vol": 128400,
+   "range_pct": 12.4,
+   "rally_pct": 80.0,
+   "last_close_date": "2026-12-31",
+   "ticker": "FMFC",
+   "float": 1146700,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.88,
+   "avg_vol": 188420,
    "range_pct": 12.3,
    "rally_pct": 44.0,
    "last_close_date": "2026-12-31",
@@ -1568,20 +1572,8 @@
    "reverse_split": false
   },
   {
-   "price": 1.0,
-   "avg_vol": 128264,
-   "range_pct": 12.3,
-   "rally_pct": 80.0,
-   "last_close_date": "2026-12-31",
-   "ticker": "FMFC",
-   "float": 1146700,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 0.72,
-   "avg_vol": 121807,
+   "price": 0.706,
+   "avg_vol": 121975,
    "range_pct": 12.2,
    "rally_pct": 85.8,
    "last_close_date": "2026-12-31",
@@ -1596,8 +1588,24 @@
    "company": "Neurosense Therapeutics Ltd."
   },
   {
-   "price": 1.26,
-   "avg_vol": 122967,
+   "price": 1.07,
+   "avg_vol": 109440,
+   "range_pct": 12.1,
+   "rally_pct": 156.6,
+   "last_close_date": "2026-12-31",
+   "ticker": "SGRX",
+   "float": 516405,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": true,
+   "split_date": "2026-08-21",
+   "split_ratio": "5:1 Reverse split",
+   "days_since_split": 49,
+   "company": "Sangrix Inc"
+  },
+  {
+   "price": 1.27,
+   "avg_vol": 123218,
    "range_pct": 11.9,
    "rally_pct": 137.1,
    "last_close_date": "2026-12-31",
@@ -1612,24 +1620,8 @@
    "company": "Cenntro Inc"
   },
   {
-   "price": 1.04,
-   "avg_vol": 109071,
-   "range_pct": 11.9,
-   "rally_pct": 156.6,
-   "last_close_date": "2026-12-31",
-   "ticker": "SGRX",
-   "float": 516405,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": true,
-   "split_date": "2026-08-21",
-   "split_ratio": "5:1 Reverse split",
-   "days_since_split": 49,
-   "company": "Sangrix Inc"
-  },
-  {
-   "price": 1.316,
-   "avg_vol": 330927,
+   "price": 1.33,
+   "avg_vol": 331340,
    "range_pct": 11.8,
    "rally_pct": 201.5,
    "last_close_date": "2026-12-31",
@@ -1644,8 +1636,8 @@
    "company": "Ispecimen Inc"
   },
   {
-   "price": 2.0,
-   "avg_vol": 151681,
+   "price": 1.99,
+   "avg_vol": 151715,
    "range_pct": 11.8,
    "rally_pct": 124.3,
    "last_close_date": "2026-12-31",
@@ -1656,8 +1648,8 @@
    "reverse_split": false
   },
   {
-   "price": 0.7,
-   "avg_vol": 114570,
+   "price": 0.701,
+   "avg_vol": 115320,
    "range_pct": 11.8,
    "rally_pct": 75.2,
    "last_close_date": "2026-12-31",
@@ -1672,9 +1664,9 @@
    "company": "Airwa Inc"
   },
   {
-   "price": 1.811,
-   "avg_vol": 298821,
-   "range_pct": 11.4,
+   "price": 1.77,
+   "avg_vol": 311475,
+   "range_pct": 11.5,
    "rally_pct": 57.1,
    "last_close_date": "2026-12-31",
    "ticker": "INBS",
@@ -1684,8 +1676,8 @@
    "reverse_split": false
   },
   {
-   "price": 1.134,
-   "avg_vol": 180184,
+   "price": 1.13,
+   "avg_vol": 180500,
    "range_pct": 11.3,
    "rally_pct": 90.5,
    "last_close_date": "2026-12-31",
@@ -1701,7 +1693,7 @@
   },
   {
    "price": 1.31,
-   "avg_vol": 519044,
+   "avg_vol": 519995,
    "range_pct": 11.1,
    "rally_pct": 87.0,
    "last_close_date": "2026-12-31",
@@ -1712,9 +1704,21 @@
    "reverse_split": false
   },
   {
-   "price": 0.76,
-   "avg_vol": 217107,
-   "range_pct": 10.9,
+   "price": 0.881,
+   "avg_vol": 117305,
+   "range_pct": 11.1,
+   "rally_pct": 78.8,
+   "last_close_date": "2026-12-31",
+   "ticker": "WORX",
+   "float": 1387099,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.728,
+   "avg_vol": 217475,
+   "range_pct": 11.0,
    "rally_pct": 96.9,
    "last_close_date": "2026-12-31",
    "ticker": "DKI",
@@ -1728,20 +1732,8 @@
    "company": "Darkiris Inc"
   },
   {
-   "price": 0.889,
-   "avg_vol": 116947,
-   "range_pct": 10.9,
-   "rally_pct": 72.2,
-   "last_close_date": "2026-12-31",
-   "ticker": "WORX",
-   "float": 1387099,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.54,
-   "avg_vol": 4487075,
+   "price": 1.525,
+   "avg_vol": 4488090,
    "range_pct": 10.8,
    "rally_pct": 172.6,
    "last_close_date": "2026-12-31",
@@ -1752,8 +1744,24 @@
    "reverse_split": false
   },
   {
+   "price": 0.791,
+   "avg_vol": 241415,
+   "range_pct": 10.7,
+   "rally_pct": 74.3,
+   "last_close_date": "2026-12-31",
+   "ticker": "MSS",
+   "float": 2395242,
+   "float_status": "bound",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": true,
+   "split_date": "2026-07-22",
+   "split_ratio": "5:1 Reverse split",
+   "days_since_split": 79,
+   "company": "Maison Solutions Inc"
+  },
+  {
    "price": 4.03,
-   "avg_vol": 148496,
+   "avg_vol": 148770,
    "range_pct": 10.7,
    "rally_pct": 91.7,
    "last_close_date": "2026-12-31",
@@ -1768,24 +1776,8 @@
    "company": "Wellchange Holdings Co Ltd."
   },
   {
-   "price": 0.744,
-   "avg_vol": 241249,
-   "range_pct": 10.6,
-   "rally_pct": 74.4,
-   "last_close_date": "2026-12-31",
-   "ticker": "MSS",
-   "float": 2395242,
-   "float_status": "bound",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": true,
-   "split_date": "2026-07-22",
-   "split_ratio": "5:1 Reverse split",
-   "days_since_split": 79,
-   "company": "Maison Solutions Inc"
-  },
-  {
-   "price": 2.125,
-   "avg_vol": 132542,
+   "price": 2.12,
+   "avg_vol": 133015,
    "range_pct": 10.4,
    "rally_pct": 59.6,
    "last_close_date": "2026-12-31",
@@ -1800,8 +1792,8 @@
    "company": "Bio Key International Inc"
   },
   {
-   "price": 4.015,
-   "avg_vol": 885600,
+   "price": 4.16,
+   "avg_vol": 886770,
    "range_pct": 10.3,
    "rally_pct": 76.3,
    "last_close_date": "2026-12-31",
@@ -1812,8 +1804,8 @@
    "reverse_split": false
   },
   {
-   "price": 1.023,
-   "avg_vol": 106684,
+   "price": 1.03,
+   "avg_vol": 107065,
    "range_pct": 10.0,
    "rally_pct": 85.1,
    "last_close_date": "2026-12-31",
@@ -1828,9 +1820,9 @@
    "company": "Ipower Inc"
   },
   {
-   "price": 2.56,
-   "avg_vol": 1572863,
-   "range_pct": 9.7,
+   "price": 2.43,
+   "avg_vol": 1573315,
+   "range_pct": 9.9,
    "rally_pct": 63.5,
    "last_close_date": "2026-12-31",
    "ticker": "CRE",
@@ -1840,8 +1832,8 @@
    "reverse_split": false
   },
   {
-   "price": 0.95,
-   "avg_vol": 121040,
+   "price": 0.935,
+   "avg_vol": 121240,
    "range_pct": 9.4,
    "rally_pct": 42.9,
    "last_close_date": "2026-12-31",
@@ -1852,9 +1844,9 @@
    "reverse_split": false
   },
   {
-   "price": 6.6,
-   "avg_vol": 10872573,
-   "range_pct": 45.9,
+   "price": 5.25,
+   "avg_vol": 11789640,
+   "range_pct": 47.0,
    "rally_pct": 1346.5,
    "last_close_date": "2026-12-31",
    "ticker": "WNW",
@@ -1864,8 +1856,8 @@
    "reverse_split": false
   },
   {
-   "price": 1.12,
-   "avg_vol": 3381813,
+   "price": 1.16,
+   "avg_vol": 3386750,
    "range_pct": 32.8,
    "rally_pct": 729.2,
    "last_close_date": "2026-12-31",
@@ -1876,9 +1868,9 @@
    "reverse_split": false
   },
   {
-   "price": 1.17,
-   "avg_vol": 530616,
-   "range_pct": 31.6,
+   "price": 1.27,
+   "avg_vol": 534355,
+   "range_pct": 31.7,
    "rally_pct": 507.5,
    "last_close_date": "2026-12-31",
    "ticker": "LXEH",
@@ -1892,9 +1884,9 @@
    "company": "Lixiang Education Holding Co Ltd."
   },
   {
-   "price": 2.655,
-   "avg_vol": 685360,
-   "range_pct": 30.6,
+   "price": 2.64,
+   "avg_vol": 688405,
+   "range_pct": 30.7,
    "rally_pct": 526.5,
    "last_close_date": "2026-12-31",
    "ticker": "AUC",
@@ -1904,21 +1896,9 @@
    "reverse_split": false
   },
   {
-   "price": 6.595,
-   "avg_vol": 115202,
-   "range_pct": 27.5,
-   "rally_pct": 184.8,
-   "last_close_date": "2026-12-31",
-   "ticker": "CIGL",
-   "float": 16471371,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 3.225,
-   "avg_vol": 1255147,
-   "range_pct": 27.5,
+   "price": 3.27,
+   "avg_vol": 1259635,
+   "range_pct": 27.7,
    "rally_pct": 270.8,
    "last_close_date": "2026-12-31",
    "ticker": "NTHI",
@@ -1928,8 +1908,20 @@
    "reverse_split": false
   },
   {
-   "price": 1.31,
-   "avg_vol": 7641845,
+   "price": 6.35,
+   "avg_vol": 115427,
+   "range_pct": 27.6,
+   "rally_pct": 184.8,
+   "last_close_date": "2026-12-31",
+   "ticker": "CIGL",
+   "float": 16471371,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.3,
+   "avg_vol": 7642521,
    "range_pct": 26.8,
    "rally_pct": 374.3,
    "last_close_date": "2026-12-31",
@@ -1940,9 +1932,9 @@
    "reverse_split": false
   },
   {
-   "price": 6.305,
-   "avg_vol": 1069424,
-   "range_pct": 26.3,
+   "price": 6.76,
+   "avg_vol": 1072685,
+   "range_pct": 26.5,
    "rally_pct": 379.0,
    "last_close_date": "2026-12-31",
    "ticker": "SPWR",
@@ -1952,9 +1944,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.653,
-   "avg_vol": 2261619,
-   "range_pct": 26.0,
+   "price": 0.633,
+   "avg_vol": 2303635,
+   "range_pct": 26.1,
    "rally_pct": 220.9,
    "last_close_date": "2026-12-31",
    "ticker": "OXBR",
@@ -1964,10 +1956,10 @@
    "reverse_split": false
   },
   {
-   "price": 0.985,
-   "avg_vol": 446019,
+   "price": 1.01,
+   "avg_vol": 449428,
    "range_pct": 25.6,
-   "rally_pct": 18954.0,
+   "rally_pct": 18945.5,
    "last_close_date": "2026-12-31",
    "ticker": "NIVF",
    "float": 5781921,
@@ -1976,10 +1968,10 @@
    "reverse_split": false
   },
   {
-   "price": 1.03,
-   "avg_vol": 382398,
+   "price": 1.06,
+   "avg_vol": 382699,
    "range_pct": 25.6,
-   "rally_pct": 904.2,
+   "rally_pct": 904.3,
    "last_close_date": "2026-12-31",
    "ticker": "TRNR",
    "float": 12625839,
@@ -1992,9 +1984,9 @@
    "company": "Interactive Strength Inc"
   },
   {
-   "price": 4.675,
-   "avg_vol": 2763630,
-   "range_pct": 24.4,
+   "price": 4.54,
+   "avg_vol": 2768110,
+   "range_pct": 24.8,
    "rally_pct": 381.8,
    "last_close_date": "2026-12-31",
    "ticker": "SKIL",
@@ -2004,8 +1996,20 @@
    "reverse_split": false
   },
   {
-   "price": 1.038,
-   "avg_vol": 2935469,
+   "price": 0.537,
+   "avg_vol": 946615,
+   "range_pct": 24.6,
+   "rally_pct": 350.9,
+   "last_close_date": "2026-12-31",
+   "ticker": "WSHP",
+   "float": 11717133,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.04,
+   "avg_vol": 2943655,
    "range_pct": 22.8,
    "rally_pct": 356.4,
    "last_close_date": "2026-12-31",
@@ -2017,7 +2021,7 @@
   },
   {
    "price": 1.68,
-   "avg_vol": 1659325,
+   "avg_vol": 1664435,
    "range_pct": 22.6,
    "rally_pct": 2866.9,
    "last_close_date": "2026-12-31",
@@ -2028,8 +2032,8 @@
    "reverse_split": false
   },
   {
-   "price": 6.252,
-   "avg_vol": 155170,
+   "price": 5.97,
+   "avg_vol": 156860,
    "range_pct": 22.1,
    "rally_pct": 394.9,
    "last_close_date": "2026-12-31",
@@ -2040,24 +2044,20 @@
    "reverse_split": false
   },
   {
-   "price": 1.175,
-   "avg_vol": 2581007,
+   "price": 0.651,
+   "avg_vol": 1383345,
    "range_pct": 22.0,
-   "rally_pct": 205.5,
+   "rally_pct": 284.0,
    "last_close_date": "2026-12-31",
-   "ticker": "JDZG",
-   "float": 10381512,
+   "ticker": "EPSM",
+   "float": 13423034,
    "float_status": "unverified",
    "float_source": "yahoo_shares_full",
-   "reverse_split": true,
-   "split_date": "2026-06-01",
-   "split_ratio": "10:1 Reverse split",
-   "days_since_split": 130,
-   "company": "Jiade Ltd."
+   "reverse_split": false
   },
   {
-   "price": 0.555,
-   "avg_vol": 138190,
+   "price": 0.554,
+   "avg_vol": 138895,
    "range_pct": 21.9,
    "rally_pct": 245.0,
    "last_close_date": "2026-12-31",
@@ -2068,21 +2068,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.605,
-   "avg_vol": 1382046,
-   "range_pct": 21.7,
-   "rally_pct": 284.0,
-   "last_close_date": "2026-12-31",
-   "ticker": "EPSM",
-   "float": 13423034,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.03,
-   "avg_vol": 1435733,
-   "range_pct": 21.5,
+   "price": 1.0,
+   "avg_vol": 1436065,
+   "range_pct": 21.6,
    "rally_pct": 227.0,
    "last_close_date": "2026-12-31",
    "ticker": "AXNX",
@@ -2092,8 +2080,8 @@
    "reverse_split": false
   },
   {
-   "price": 0.816,
-   "avg_vol": 3371254,
+   "price": 0.813,
+   "avg_vol": 3381785,
    "range_pct": 21.4,
    "rally_pct": 223.1,
    "last_close_date": "2026-12-31",
@@ -2104,9 +2092,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.674,
-   "avg_vol": 10429359,
-   "range_pct": 21.3,
+   "price": 0.631,
+   "avg_vol": 10429625,
+   "range_pct": 21.4,
    "rally_pct": 332.0,
    "last_close_date": "2026-12-31",
    "ticker": "FGL",
@@ -2120,8 +2108,8 @@
    "company": "Founder Group Ltd."
   },
   {
-   "price": 5.29,
-   "avg_vol": 214354,
+   "price": 5.05,
+   "avg_vol": 214765,
    "range_pct": 21.3,
    "rally_pct": 181.6,
    "last_close_date": "2026-12-31",
@@ -2132,8 +2120,8 @@
    "reverse_split": false
   },
   {
-   "price": 7.775,
-   "avg_vol": 1283971,
+   "price": 7.88,
+   "avg_vol": 1285955,
    "range_pct": 21.2,
    "rally_pct": 148.0,
    "last_close_date": "2026-12-31",
@@ -2144,8 +2132,8 @@
    "reverse_split": false
   },
   {
-   "price": 0.646,
-   "avg_vol": 8941925,
+   "price": 0.639,
+   "avg_vol": 8943895,
    "range_pct": 21.2,
    "rally_pct": 219.5,
    "last_close_date": "2026-12-31",
@@ -2156,9 +2144,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.761,
-   "avg_vol": 187412,
-   "range_pct": 21.1,
+   "price": 0.741,
+   "avg_vol": 187860,
+   "range_pct": 21.2,
    "rally_pct": 232.9,
    "last_close_date": "2026-12-31",
    "ticker": "MODD",
@@ -2168,8 +2156,8 @@
    "reverse_split": false
   },
   {
-   "price": 1.868,
-   "avg_vol": 510000,
+   "price": 1.82,
+   "avg_vol": 510144,
    "range_pct": 20.9,
    "rally_pct": 272.7,
    "last_close_date": "2026-12-31",
@@ -2180,10 +2168,10 @@
    "reverse_split": false
   },
   {
-   "price": 0.682,
-   "avg_vol": 226990,
-   "range_pct": 20.5,
-   "rally_pct": 252.5,
+   "price": 0.724,
+   "avg_vol": 228345,
+   "range_pct": 20.6,
+   "rally_pct": 256.6,
    "last_close_date": "2026-12-31",
    "ticker": "QNTM",
    "float": 6429595,
@@ -2192,9 +2180,9 @@
    "reverse_split": false
   },
   {
-   "price": 1.88,
-   "avg_vol": 12482960,
-   "range_pct": 20.1,
+   "price": 1.91,
+   "avg_vol": 12486915,
+   "range_pct": 20.2,
    "rally_pct": 935.5,
    "last_close_date": "2026-12-31",
    "ticker": "WIMI",
@@ -2204,8 +2192,8 @@
    "reverse_split": false
   },
   {
-   "price": 0.61,
-   "avg_vol": 1110650,
+   "price": 0.609,
+   "avg_vol": 1116295,
    "range_pct": 19.8,
    "rally_pct": 174.0,
    "last_close_date": "2026-12-31",
@@ -2216,20 +2204,32 @@
    "reverse_split": false
   },
   {
-   "price": 2.78,
-   "avg_vol": 21126110,
-   "range_pct": 19.6,
-   "rally_pct": 1280.0,
-   "last_close_date": "2026-12-30",
-   "ticker": "CNEY",
-   "float": 13284953,
+   "price": 0.8,
+   "avg_vol": 239805,
+   "range_pct": 19.5,
+   "rally_pct": 228.6,
+   "last_close_date": "2026-12-31",
+   "ticker": "SUNE",
+   "float": 6513108,
    "float_status": "unverified",
    "float_source": "yahoo_shares_full",
    "reverse_split": false
   },
   {
-   "price": 0.756,
-   "avg_vol": 121952,
+   "price": 0.51,
+   "avg_vol": 121805,
+   "range_pct": 19.4,
+   "rally_pct": 116.7,
+   "last_close_date": "2026-12-31",
+   "ticker": "CABR",
+   "float": 11503940,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.76,
+   "avg_vol": 122620,
    "range_pct": 19.4,
    "rally_pct": 81.0,
    "last_close_date": "2026-12-31",
@@ -2240,8 +2240,8 @@
    "reverse_split": false
   },
   {
-   "price": 6.823,
-   "avg_vol": 356794,
+   "price": 6.92,
+   "avg_vol": 357385,
    "range_pct": 19.2,
    "rally_pct": 127.0,
    "last_close_date": "2026-12-31",
@@ -2252,8 +2252,8 @@
    "reverse_split": false
   },
   {
-   "price": 7.734,
-   "avg_vol": 117848,
+   "price": 7.85,
+   "avg_vol": 118224,
    "range_pct": 19.2,
    "rally_pct": 237.6,
    "last_close_date": "2026-12-31",
@@ -2268,9 +2268,9 @@
    "company": "Diginex Ltd."
   },
   {
-   "price": 0.69,
-   "avg_vol": 2832242,
-   "range_pct": 19.0,
+   "price": 0.707,
+   "avg_vol": 2833045,
+   "range_pct": 19.1,
    "rally_pct": 154.3,
    "last_close_date": "2026-12-31",
    "ticker": "BNKK",
@@ -2280,8 +2280,8 @@
    "reverse_split": false
   },
   {
-   "price": 0.541,
-   "avg_vol": 547735,
+   "price": 0.55,
+   "avg_vol": 548430,
    "range_pct": 18.9,
    "rally_pct": 94.1,
    "last_close_date": "2026-12-31",
@@ -2292,9 +2292,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.596,
-   "avg_vol": 4035540,
-   "range_pct": 18.9,
+   "price": 0.626,
+   "avg_vol": 4036405,
+   "range_pct": 18.8,
    "rally_pct": 190.1,
    "last_close_date": "2026-12-31",
    "ticker": "MYSE",
@@ -2304,9 +2304,21 @@
    "reverse_split": false
   },
   {
-   "price": 1.57,
-   "avg_vol": 6681844,
-   "range_pct": 18.5,
+   "price": 2.78,
+   "avg_vol": 21123570,
+   "range_pct": 18.7,
+   "rally_pct": 1280.0,
+   "last_close_date": "2026-12-31",
+   "ticker": "CNEY",
+   "float": 29581241,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.55,
+   "avg_vol": 7114275,
+   "range_pct": 18.6,
    "rally_pct": 193.3,
    "last_close_date": "2026-12-31",
    "ticker": "COPR",
@@ -2316,21 +2328,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.916,
-   "avg_vol": 231979,
+   "price": 0.756,
+   "avg_vol": 4169245,
    "range_pct": 18.5,
-   "rally_pct": 228.6,
-   "last_close_date": "2026-12-31",
-   "ticker": "SUNE",
-   "float": 6513108,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 0.78,
-   "avg_vol": 4168233,
-   "range_pct": 18.4,
    "rally_pct": 184.8,
    "last_close_date": "2026-12-31",
    "ticker": "DTSS",
@@ -2340,8 +2340,8 @@
    "reverse_split": false
   },
   {
-   "price": 0.534,
-   "avg_vol": 565580,
+   "price": 0.535,
+   "avg_vol": 573490,
    "range_pct": 18.3,
    "rally_pct": 104.1,
    "last_close_date": "2026-12-31",
@@ -2352,22 +2352,10 @@
    "reverse_split": false
   },
   {
-   "price": 3.45,
-   "avg_vol": 8260669,
-   "range_pct": 18.1,
-   "rally_pct": 189.4,
-   "last_close_date": "2026-12-31",
-   "ticker": "QXL",
-   "float": 22125921,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.66,
-   "avg_vol": 582103,
-   "range_pct": 18.1,
-   "rally_pct": 160.8,
+   "price": 1.64,
+   "avg_vol": 582500,
+   "range_pct": 18.3,
+   "rally_pct": 161.5,
    "last_close_date": "2026-12-31",
    "ticker": "YXT",
    "float": 6610266,
@@ -2380,8 +2368,20 @@
    "company": "Yxtcom Group Holding Ltd."
   },
   {
-   "price": 0.668,
-   "avg_vol": 693180,
+   "price": 3.45,
+   "avg_vol": 8263195,
+   "range_pct": 18.1,
+   "rally_pct": 189.4,
+   "last_close_date": "2026-12-31",
+   "ticker": "QXL",
+   "float": 22125921,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.659,
+   "avg_vol": 693720,
    "range_pct": 18.0,
    "rally_pct": 174.5,
    "last_close_date": "2026-12-31",
@@ -2392,9 +2392,9 @@
    "reverse_split": false
   },
   {
-   "price": 6.21,
-   "avg_vol": 183778,
-   "range_pct": 17.6,
+   "price": 6.22,
+   "avg_vol": 183955,
+   "range_pct": 17.7,
    "rally_pct": 300.6,
    "last_close_date": "2026-12-31",
    "ticker": "LBGJ",
@@ -2408,8 +2408,20 @@
    "company": "Li Bang International Corp Inc"
   },
   {
-   "price": 1.725,
-   "avg_vol": 112232,
+   "price": 2.26,
+   "avg_vol": 127172,
+   "range_pct": 17.5,
+   "rally_pct": 155.1,
+   "last_close_date": "2026-12-31",
+   "ticker": "IGC",
+   "float": 11668717,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.75,
+   "avg_vol": 112535,
    "range_pct": 17.5,
    "rally_pct": 145.2,
    "last_close_date": "2026-12-31",
@@ -2420,8 +2432,8 @@
    "reverse_split": false
   },
   {
-   "price": 5.705,
-   "avg_vol": 938452,
+   "price": 6.4,
+   "avg_vol": 949114,
    "range_pct": 17.5,
    "rally_pct": 135.6,
    "last_close_date": "2026-12-31",
@@ -2432,8 +2444,8 @@
    "reverse_split": false
   },
   {
-   "price": 1.715,
-   "avg_vol": 104691,
+   "price": 1.77,
+   "avg_vol": 105260,
    "range_pct": 17.4,
    "rally_pct": 175.0,
    "last_close_date": "2026-12-31",
@@ -2444,21 +2456,9 @@
    "reverse_split": false
   },
   {
-   "price": 2.24,
-   "avg_vol": 126514,
-   "range_pct": 17.3,
-   "rally_pct": 155.1,
-   "last_close_date": "2026-12-31",
-   "ticker": "IGC",
-   "float": 11668717,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 0.739,
-   "avg_vol": 6290966,
-   "range_pct": 17.2,
+   "price": 0.797,
+   "avg_vol": 6396960,
+   "range_pct": 17.1,
    "rally_pct": 177.3,
    "last_close_date": "2026-12-31",
    "ticker": "NAMI",
@@ -2472,8 +2472,8 @@
    "company": "Jinxin Technology Holding Co."
   },
   {
-   "price": 0.767,
-   "avg_vol": 144486,
+   "price": 0.768,
+   "avg_vol": 145190,
    "range_pct": 17.1,
    "rally_pct": 184.0,
    "last_close_date": "2026-12-31",
@@ -2484,9 +2484,9 @@
    "reverse_split": false
   },
   {
-   "price": 2.15,
-   "avg_vol": 345170,
-   "range_pct": 16.9,
+   "price": 2.215,
+   "avg_vol": 350207,
+   "range_pct": 16.8,
    "rally_pct": 88.9,
    "last_close_date": "2026-12-31",
    "ticker": "INVZ",
@@ -2496,8 +2496,8 @@
    "reverse_split": false
   },
   {
-   "price": 3.68,
-   "avg_vol": 122818,
+   "price": 3.64,
+   "avg_vol": 123315,
    "range_pct": 16.8,
    "rally_pct": 96.4,
    "last_close_date": "2026-12-31",
@@ -2508,8 +2508,8 @@
    "reverse_split": false
   },
   {
-   "price": 1.8,
-   "avg_vol": 162417,
+   "price": 1.77,
+   "avg_vol": 163760,
    "range_pct": 16.7,
    "rally_pct": 79.6,
    "last_close_date": "2026-12-31",
@@ -2520,10 +2520,10 @@
    "reverse_split": false
   },
   {
-   "price": 0.739,
-   "avg_vol": 775089,
+   "price": 0.717,
+   "avg_vol": 792390,
    "range_pct": 16.7,
-   "rally_pct": 133.5,
+   "rally_pct": 133.4,
    "last_close_date": "2026-12-31",
    "ticker": "RNAZ",
    "float": 17303883,
@@ -2532,9 +2532,25 @@
    "reverse_split": false
   },
   {
-   "price": 1.12,
-   "avg_vol": 3168469,
-   "range_pct": 16.5,
+   "price": 0.722,
+   "avg_vol": 146685,
+   "range_pct": 16.6,
+   "rally_pct": 198.1,
+   "last_close_date": "2026-12-31",
+   "ticker": "CALC",
+   "float": 6895149,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": true,
+   "split_date": "2026-08-31",
+   "split_ratio": "5:1 Reverse split",
+   "days_since_split": 39,
+   "company": "Calcimedica Inc"
+  },
+  {
+   "price": 1.08,
+   "avg_vol": 3168565,
+   "range_pct": 16.6,
    "rally_pct": 251.7,
    "last_close_date": "2026-12-31",
    "ticker": "ENGY",
@@ -2544,9 +2560,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.577,
-   "avg_vol": 4026184,
-   "range_pct": 16.4,
+   "price": 0.584,
+   "avg_vol": 4033130,
+   "range_pct": 16.5,
    "rally_pct": 140.4,
    "last_close_date": "2026-12-31",
    "ticker": "DFNS",
@@ -2560,8 +2576,8 @@
    "company": "T3 Defense Inc"
   },
   {
-   "price": 0.56,
-   "avg_vol": 332515,
+   "price": 0.55,
+   "avg_vol": 334670,
    "range_pct": 16.4,
    "rally_pct": 97.3,
    "last_close_date": "2026-12-31",
@@ -2572,8 +2588,20 @@
    "reverse_split": false
   },
   {
-   "price": 0.65,
-   "avg_vol": 1870725,
+   "price": 1.27,
+   "avg_vol": 124938,
+   "range_pct": 16.4,
+   "rally_pct": 201.3,
+   "last_close_date": "2026-12-31",
+   "ticker": "NTWOW",
+   "float": 17250000,
+   "float_status": "unverified",
+   "float_source": "sec_edgar",
+   "reverse_split": false
+  },
+  {
+   "price": 0.666,
+   "avg_vol": 1872635,
    "range_pct": 16.4,
    "rally_pct": 107.2,
    "last_close_date": "2026-12-31",
@@ -2588,36 +2616,8 @@
    "company": "Wetour Robotics Ltd."
   },
   {
-   "price": 0.661,
-   "avg_vol": 145164,
-   "range_pct": 16.2,
-   "rally_pct": 198.1,
-   "last_close_date": "2026-12-31",
-   "ticker": "CALC",
-   "float": 6895149,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": true,
-   "split_date": "2026-08-31",
-   "split_ratio": "5:1 Reverse split",
-   "days_since_split": 39,
-   "company": "Calcimedica Inc"
-  },
-  {
-   "price": 1.21,
-   "avg_vol": 124046,
-   "range_pct": 16.2,
-   "rally_pct": 201.3,
-   "last_close_date": "2026-12-31",
-   "ticker": "NTWOW",
-   "float": 17250000,
-   "float_status": "unverified",
-   "float_source": "sec_edgar",
-   "reverse_split": false
-  },
-  {
-   "price": 1.89,
-   "avg_vol": 1001790,
+   "price": 2.01,
+   "avg_vol": 1018060,
    "range_pct": 16.2,
    "rally_pct": 126.3,
    "last_close_date": "2026-12-31",
@@ -2629,9 +2629,9 @@
   },
   {
    "price": 1.1,
-   "avg_vol": 393862,
+   "avg_vol": 395880,
    "range_pct": 16.1,
-   "rally_pct": 95.5,
+   "rally_pct": 97.3,
    "last_close_date": "2026-12-31",
    "ticker": "BRLS",
    "float": 21463307,
@@ -2640,8 +2640,8 @@
    "reverse_split": false
   },
   {
-   "price": 5.235,
-   "avg_vol": 2706596,
+   "price": 5.35,
+   "avg_vol": 2720650,
    "range_pct": 16.1,
    "rally_pct": 109.4,
    "last_close_date": "2026-12-31",
@@ -2656,8 +2656,20 @@
    "company": "Beyond Meat Inc"
   },
   {
-   "price": 0.552,
-   "avg_vol": 1564999,
+   "price": 0.86,
+   "avg_vol": 367090,
+   "range_pct": 16.1,
+   "rally_pct": 78.0,
+   "last_close_date": "2026-12-31",
+   "ticker": "ORKT",
+   "float": 5839770,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.53,
+   "avg_vol": 1565305,
    "range_pct": 16.0,
    "rally_pct": 79.2,
    "last_close_date": "2026-12-31",
@@ -2668,21 +2680,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.94,
-   "avg_vol": 359411,
-   "range_pct": 16.0,
-   "rally_pct": 78.0,
-   "last_close_date": "2026-12-31",
-   "ticker": "ORKT",
-   "float": 5839770,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 0.588,
-   "avg_vol": 5260072,
-   "range_pct": 15.8,
+   "price": 0.586,
+   "avg_vol": 5262040,
+   "range_pct": 15.9,
    "rally_pct": 224.0,
    "last_close_date": "2026-12-31",
    "ticker": "ICCM",
@@ -2696,9 +2696,9 @@
    "company": "Icecure Medical Ltd."
   },
   {
-   "price": 4.115,
-   "avg_vol": 448931,
-   "range_pct": 15.7,
+   "price": 4.18,
+   "avg_vol": 456307,
+   "range_pct": 15.8,
    "rally_pct": 87.9,
    "last_close_date": "2026-12-31",
    "ticker": "RC",
@@ -2708,8 +2708,8 @@
    "reverse_split": false
   },
   {
-   "price": 0.62,
-   "avg_vol": 136881,
+   "price": 0.618,
+   "avg_vol": 145350,
    "range_pct": 15.4,
    "rally_pct": 151.0,
    "last_close_date": "2026-12-31",
@@ -2720,34 +2720,10 @@
    "reverse_split": false
   },
   {
-   "price": 0.924,
-   "avg_vol": 10025247,
+   "price": 1.12,
+   "avg_vol": 156445,
    "range_pct": 15.3,
-   "rally_pct": 263.4,
-   "last_close_date": "2026-12-31",
-   "ticker": "CLRB",
-   "float": 10039183,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 0.56,
-   "avg_vol": 318790,
-   "range_pct": 15.2,
-   "rally_pct": 63.2,
-   "last_close_date": "2026-12-31",
-   "ticker": "BENF",
-   "float": 19176656,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.146,
-   "avg_vol": 156121,
-   "range_pct": 15.2,
-   "rally_pct": 172.7,
+   "rally_pct": 175.2,
    "last_close_date": "2026-12-31",
    "ticker": "BYAH",
    "float": 5768158,
@@ -2760,9 +2736,81 @@
    "company": "Park Ha Biological Technology Co Ltd."
   },
   {
-   "price": 0.98,
-   "avg_vol": 1200824,
+   "price": 0.88,
+   "avg_vol": 10031700,
+   "range_pct": 15.3,
+   "rally_pct": 263.4,
+   "last_close_date": "2026-12-31",
+   "ticker": "CLRB",
+   "float": 10039183,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.55,
+   "avg_vol": 319370,
+   "range_pct": 15.2,
+   "rally_pct": 63.2,
+   "last_close_date": "2026-12-31",
+   "ticker": "BENF",
+   "float": 19176656,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 2.47,
+   "avg_vol": 229305,
    "range_pct": 15.1,
+   "rally_pct": 133.6,
+   "last_close_date": "2026-12-31",
+   "ticker": "HSCS",
+   "float": 6109419,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 2.54,
+   "avg_vol": 130340,
+   "range_pct": 15.1,
+   "rally_pct": 67.4,
+   "last_close_date": "2026-12-31",
+   "ticker": "VAI",
+   "float": 20041684,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.622,
+   "avg_vol": 449680,
+   "range_pct": 15.1,
+   "rally_pct": 407.7,
+   "last_close_date": "2026-12-31",
+   "ticker": "VGAS",
+   "float": 22049621,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 2.98,
+   "avg_vol": 155655,
+   "range_pct": 14.9,
+   "rally_pct": 343.6,
+   "last_close_date": "2026-12-31",
+   "ticker": "MWG",
+   "float": 5142024,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.02,
+   "avg_vol": 1239425,
+   "range_pct": 14.9,
    "rally_pct": 126.7,
    "last_close_date": "2026-12-31",
    "ticker": "YMT",
@@ -2776,44 +2824,8 @@
    "company": "Yimutian Inc"
   },
   {
-   "price": 2.42,
-   "avg_vol": 227410,
-   "range_pct": 15.0,
-   "rally_pct": 132.4,
-   "last_close_date": "2026-12-31",
-   "ticker": "HSCS",
-   "float": 6109419,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 2.535,
-   "avg_vol": 129219,
-   "range_pct": 15.0,
-   "rally_pct": 67.4,
-   "last_close_date": "2026-12-31",
-   "ticker": "VAI",
-   "float": 20041684,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 0.622,
-   "avg_vol": 449210,
-   "range_pct": 15.0,
-   "rally_pct": 406.5,
-   "last_close_date": "2026-12-31",
-   "ticker": "VGAS",
-   "float": 22049621,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.95,
-   "avg_vol": 2777366,
+   "price": 1.94,
+   "avg_vol": 2779780,
    "range_pct": 14.8,
    "rally_pct": 179.2,
    "last_close_date": "2026-12-31",
@@ -2824,45 +2836,9 @@
    "reverse_split": false
   },
   {
-   "price": 3.0,
-   "avg_vol": 155250,
+   "price": 4.77,
+   "avg_vol": 547120,
    "range_pct": 14.8,
-   "rally_pct": 337.3,
-   "last_close_date": "2026-12-31",
-   "ticker": "MWG",
-   "float": 5142024,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 2.405,
-   "avg_vol": 1347756,
-   "range_pct": 14.8,
-   "rally_pct": 270.5,
-   "last_close_date": "2026-12-31",
-   "ticker": "XHLD",
-   "float": 16949179,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.83,
-   "avg_vol": 120519,
-   "range_pct": 14.7,
-   "rally_pct": 93.0,
-   "last_close_date": "2026-12-31",
-   "ticker": "BGDE",
-   "float": 6419242,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 4.85,
-   "avg_vol": 535059,
-   "range_pct": 14.7,
    "rally_pct": 106.3,
    "last_close_date": "2026-12-31",
    "ticker": "NFE",
@@ -2876,8 +2852,32 @@
    "company": "New Fortress Energy Inc"
   },
   {
-   "price": 0.745,
-   "avg_vol": 347118,
+   "price": 2.4,
+   "avg_vol": 1354705,
+   "range_pct": 14.8,
+   "rally_pct": 270.5,
+   "last_close_date": "2026-12-31",
+   "ticker": "XHLD",
+   "float": 16949179,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.95,
+   "avg_vol": 122475,
+   "range_pct": 14.7,
+   "rally_pct": 93.0,
+   "last_close_date": "2026-12-31",
+   "ticker": "BGDE",
+   "float": 6419242,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.77,
+   "avg_vol": 351685,
    "range_pct": 14.5,
    "rally_pct": 108.6,
    "last_close_date": "2026-12-31",
@@ -2888,9 +2888,9 @@
    "reverse_split": false
   },
   {
-   "price": 1.75,
-   "avg_vol": 134937,
-   "range_pct": 14.4,
+   "price": 1.77,
+   "avg_vol": 141280,
+   "range_pct": 14.5,
    "rally_pct": 133.4,
    "last_close_date": "2026-12-31",
    "ticker": "SEAT",
@@ -2900,21 +2900,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.599,
-   "avg_vol": 264352,
-   "range_pct": 14.2,
-   "rally_pct": 83.7,
-   "last_close_date": "2026-12-31",
-   "ticker": "ASTI",
-   "float": 9816431,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 2.09,
-   "avg_vol": 123743,
-   "range_pct": 14.2,
+   "price": 2.05,
+   "avg_vol": 123950,
+   "range_pct": 14.3,
    "rally_pct": 78.5,
    "last_close_date": "2026-12-31",
    "ticker": "COSM",
@@ -2924,8 +2912,20 @@
    "reverse_split": false
   },
   {
-   "price": 0.721,
-   "avg_vol": 495512,
+   "price": 0.585,
+   "avg_vol": 266820,
+   "range_pct": 14.2,
+   "rally_pct": 83.6,
+   "last_close_date": "2026-12-31",
+   "ticker": "ASTI",
+   "float": 9816431,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.729,
+   "avg_vol": 503325,
    "range_pct": 14.1,
    "rally_pct": 101.2,
    "last_close_date": "2026-12-31",
@@ -2936,8 +2936,32 @@
    "reverse_split": false
   },
   {
-   "price": 0.757,
-   "avg_vol": 102069,
+   "price": 0.71,
+   "avg_vol": 261635,
+   "range_pct": 14.0,
+   "rally_pct": 60.0,
+   "last_close_date": "2026-12-31",
+   "ticker": "CRMN",
+   "float": 17942094,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.77,
+   "avg_vol": 130590,
+   "range_pct": 14.0,
+   "rally_pct": 70.5,
+   "last_close_date": "2026-12-31",
+   "ticker": "LVO",
+   "float": 13853682,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.75,
+   "avg_vol": 102315,
    "range_pct": 14.0,
    "rally_pct": 93.3,
    "last_close_date": "2026-12-31",
@@ -2948,8 +2972,20 @@
    "reverse_split": false
   },
   {
-   "price": 0.908,
-   "avg_vol": 9774507,
+   "price": 3.49,
+   "avg_vol": 323395,
+   "range_pct": 13.9,
+   "rally_pct": 127.0,
+   "last_close_date": "2026-12-31",
+   "ticker": "DMRC",
+   "float": 27688181,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.88,
+   "avg_vol": 9781615,
    "range_pct": 13.9,
    "rally_pct": 257.1,
    "last_close_date": "2026-12-31",
@@ -2960,33 +2996,9 @@
    "reverse_split": false
   },
   {
-   "price": 3.522,
-   "avg_vol": 317317,
+   "price": 1.91,
+   "avg_vol": 498905,
    "range_pct": 13.8,
-   "rally_pct": 127.0,
-   "last_close_date": "2026-12-31",
-   "ticker": "DMRC",
-   "float": 27688181,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 0.75,
-   "avg_vol": 258691,
-   "range_pct": 13.7,
-   "rally_pct": 60.0,
-   "last_close_date": "2026-12-31",
-   "ticker": "CRMN",
-   "float": 17942094,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.88,
-   "avg_vol": 498703,
-   "range_pct": 13.7,
    "rally_pct": 113.3,
    "last_close_date": "2026-12-31",
    "ticker": "MLGO",
@@ -2996,21 +3008,9 @@
    "reverse_split": false
   },
   {
-   "price": 0.554,
-   "avg_vol": 1074751,
-   "range_pct": 13.6,
-   "rally_pct": 87.6,
-   "last_close_date": "2026-12-31",
-   "ticker": "GENK",
-   "float": 9348201,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 8.31,
-   "avg_vol": 106222,
-   "range_pct": 13.5,
+   "price": 8.14,
+   "avg_vol": 107995,
+   "range_pct": 13.7,
    "rally_pct": 119.8,
    "last_close_date": "2026-12-31",
    "ticker": "AIOK",
@@ -3020,8 +3020,20 @@
    "reverse_split": false
   },
   {
-   "price": 0.95,
-   "avg_vol": 146342,
+   "price": 0.553,
+   "avg_vol": 1076240,
+   "range_pct": 13.7,
+   "rally_pct": 87.6,
+   "last_close_date": "2026-12-31",
+   "ticker": "GENK",
+   "float": 9348201,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.969,
+   "avg_vol": 147725,
    "range_pct": 13.5,
    "rally_pct": 84.0,
    "last_close_date": "2026-12-31",
@@ -3032,8 +3044,8 @@
    "reverse_split": false
   },
   {
-   "price": 6.805,
-   "avg_vol": 175952,
+   "price": 6.69,
+   "avg_vol": 176025,
    "range_pct": 13.4,
    "rally_pct": 98.5,
    "last_close_date": "2026-12-31",
@@ -3044,20 +3056,8 @@
    "reverse_split": false
   },
   {
-   "price": 1.88,
-   "avg_vol": 122159,
-   "range_pct": 13.1,
-   "rally_pct": 70.5,
-   "last_close_date": "2026-12-31",
-   "ticker": "LVO",
-   "float": 13853682,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.332,
-   "avg_vol": 228078,
+   "price": 1.34,
+   "avg_vol": 228640,
    "range_pct": 13.1,
    "rally_pct": 66.5,
    "last_close_date": "2026-12-31",
@@ -3068,8 +3068,20 @@
    "reverse_split": false
   },
   {
-   "price": 9.81,
-   "avg_vol": 442568,
+   "price": 3.15,
+   "avg_vol": 134450,
+   "range_pct": 13.0,
+   "rally_pct": 70.7,
+   "last_close_date": "2026-12-31",
+   "ticker": "PMN",
+   "float": 8996862,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 9.89,
+   "avg_vol": 450685,
    "range_pct": 12.8,
    "rally_pct": 38.8,
    "last_close_date": "2026-12-31",
@@ -3080,20 +3092,8 @@
    "reverse_split": false
   },
   {
-   "price": 3.245,
-   "avg_vol": 133391,
-   "range_pct": 12.8,
-   "rally_pct": 70.7,
-   "last_close_date": "2026-12-31",
-   "ticker": "PMN",
-   "float": 8996862,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 6.7,
-   "avg_vol": 255471,
+   "price": 6.67,
+   "avg_vol": 259340,
    "range_pct": 12.7,
    "rally_pct": 79.4,
    "last_close_date": "2026-12-31",
@@ -3108,8 +3108,20 @@
    "company": "Cue Biopharma Inc"
   },
   {
-   "price": 1.455,
-   "avg_vol": 120509,
+   "price": 2.4,
+   "avg_vol": 163850,
+   "range_pct": 12.7,
+   "rally_pct": 61.5,
+   "last_close_date": "2026-12-31",
+   "ticker": "EFOI",
+   "float": 6369222,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.43,
+   "avg_vol": 121410,
    "range_pct": 12.7,
    "rally_pct": 63.8,
    "last_close_date": "2026-12-31",
@@ -3120,8 +3132,8 @@
    "reverse_split": false
   },
   {
-   "price": 2.498,
-   "avg_vol": 155992,
+   "price": 2.54,
+   "avg_vol": 157640,
    "range_pct": 12.7,
    "rally_pct": 79.4,
    "last_close_date": "2026-12-31",
@@ -3132,20 +3144,20 @@
    "reverse_split": false
   },
   {
-   "price": 2.54,
-   "avg_vol": 163191,
-   "range_pct": 12.6,
-   "rally_pct": 61.5,
+   "price": 0.79,
+   "avg_vol": 136205,
+   "range_pct": 12.5,
+   "rally_pct": 51.5,
    "last_close_date": "2026-12-31",
-   "ticker": "EFOI",
-   "float": 6369222,
+   "ticker": "BCHT",
+   "float": 26137879,
    "float_status": "unverified",
    "float_source": "yahoo_shares_full",
    "reverse_split": false
   },
   {
-   "price": 0.905,
-   "avg_vol": 349700,
+   "price": 0.912,
+   "avg_vol": 351150,
    "range_pct": 12.5,
    "rally_pct": 72.4,
    "last_close_date": "2026-12-31",
@@ -3156,8 +3168,8 @@
    "reverse_split": false
   },
   {
-   "price": 0.851,
-   "avg_vol": 145128,
+   "price": 0.887,
+   "avg_vol": 147355,
    "range_pct": 12.4,
    "rally_pct": 62.5,
    "last_close_date": "2026-12-31",
@@ -3168,20 +3180,20 @@
    "reverse_split": false
   },
   {
-   "price": 0.809,
-   "avg_vol": 132488,
-   "range_pct": 12.3,
-   "rally_pct": 51.5,
+   "price": 0.82,
+   "avg_vol": 407250,
+   "range_pct": 12.2,
+   "rally_pct": 47.6,
    "last_close_date": "2026-12-31",
-   "ticker": "BCHT",
-   "float": 26137879,
+   "ticker": "AVD",
+   "float": 29553079,
    "float_status": "unverified",
    "float_source": "yahoo_shares_full",
    "reverse_split": false
   },
   {
-   "price": 5.25,
-   "avg_vol": 126973,
+   "price": 5.09,
+   "avg_vol": 129225,
    "range_pct": 12.2,
    "rally_pct": 65.9,
    "last_close_date": "2026-12-31",
@@ -3192,8 +3204,8 @@
    "reverse_split": false
   },
   {
-   "price": 3.845,
-   "avg_vol": 929712,
+   "price": 3.9,
+   "avg_vol": 935180,
    "range_pct": 12.0,
    "rally_pct": 42.5,
    "last_close_date": "2026-12-31",
@@ -3208,45 +3220,9 @@
    "company": "Greenland Mines Ltd."
   },
   {
-   "price": 0.797,
-   "avg_vol": 404075,
-   "range_pct": 11.9,
-   "rally_pct": 47.6,
-   "last_close_date": "2026-12-31",
-   "ticker": "AVD",
-   "float": 29553079,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 0.691,
-   "avg_vol": 106344,
-   "range_pct": 11.9,
-   "rally_pct": 73.0,
-   "last_close_date": "2026-12-31",
-   "ticker": "BFRI",
-   "float": 17949000,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 8.87,
-   "avg_vol": 1584025,
-   "range_pct": 11.9,
-   "rally_pct": 306.1,
-   "last_close_date": "2026-12-31",
-   "ticker": "CSBR",
-   "float": 14267540,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 0.82,
-   "avg_vol": 227476,
-   "range_pct": 11.9,
+   "price": 0.823,
+   "avg_vol": 232115,
+   "range_pct": 12.0,
    "rally_pct": 56.0,
    "last_close_date": "2026-12-31",
    "ticker": "GUTS",
@@ -3260,57 +3236,21 @@
    "company": "Fractyl Health Inc"
   },
   {
-   "price": 0.635,
-   "avg_vol": 183801,
-   "range_pct": 11.8,
-   "rally_pct": 83.7,
+   "price": 0.706,
+   "avg_vol": 110610,
+   "range_pct": 11.9,
+   "rally_pct": 73.0,
    "last_close_date": "2026-12-31",
-   "ticker": "LITS",
-   "float": 29884653,
+   "ticker": "BFRI",
+   "float": 17949000,
    "float_status": "unverified",
    "float_source": "yahoo_shares_full",
    "reverse_split": false
   },
   {
-   "price": 4.665,
-   "avg_vol": 964441,
-   "range_pct": 11.8,
-   "rally_pct": 67.5,
-   "last_close_date": "2026-12-31",
-   "ticker": "USDE",
-   "float": 24139576,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.7,
-   "avg_vol": 1024196,
-   "range_pct": 11.7,
-   "rally_pct": 53.3,
-   "last_close_date": "2026-12-31",
-   "ticker": "SER",
-   "float": 26569458,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 2.18,
-   "avg_vol": 119669,
-   "range_pct": 11.6,
-   "rally_pct": 54.8,
-   "last_close_date": "2026-12-31",
-   "ticker": "BESS",
-   "float": 7397573,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.305,
-   "avg_vol": 265808,
-   "range_pct": 11.6,
+   "price": 1.27,
+   "avg_vol": 266190,
+   "range_pct": 11.9,
    "rally_pct": 84.6,
    "last_close_date": "2026-12-31",
    "ticker": "BIYA",
@@ -3324,8 +3264,56 @@
    "company": "Baiya International Group Inc"
   },
   {
+   "price": 8.84,
+   "avg_vol": 1584640,
+   "range_pct": 11.9,
+   "rally_pct": 306.1,
+   "last_close_date": "2026-12-31",
+   "ticker": "CSBR",
+   "float": 14267540,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 0.63,
+   "avg_vol": 187505,
+   "range_pct": 11.8,
+   "rally_pct": 83.7,
+   "last_close_date": "2026-12-31",
+   "ticker": "LITS",
+   "float": 29884653,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 1.78,
+   "avg_vol": 1025165,
+   "range_pct": 11.8,
+   "rally_pct": 53.3,
+   "last_close_date": "2026-12-31",
+   "ticker": "SER",
+   "float": 26569458,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 4.77,
+   "avg_vol": 970540,
+   "range_pct": 11.8,
+   "rally_pct": 67.5,
+   "last_close_date": "2026-12-31",
+   "ticker": "USDE",
+   "float": 24139576,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
    "price": 1.71,
-   "avg_vol": 413157,
+   "avg_vol": 418070,
    "range_pct": 11.6,
    "rally_pct": 62.7,
    "last_close_date": "2026-12-31",
@@ -3336,21 +3324,9 @@
    "reverse_split": false
   },
   {
-   "price": 3.75,
-   "avg_vol": 223054,
-   "range_pct": 11.5,
-   "rally_pct": 124.3,
-   "last_close_date": "2026-12-31",
-   "ticker": "BODI",
-   "float": 7305059,
-   "float_status": "unverified",
-   "float_source": "yahoo_shares_full",
-   "reverse_split": false
-  },
-  {
-   "price": 1.239,
-   "avg_vol": 184925,
-   "range_pct": 11.5,
+   "price": 1.24,
+   "avg_vol": 186765,
+   "range_pct": 11.6,
    "rally_pct": 68.9,
    "last_close_date": "2026-12-31",
    "ticker": "MCRB",
@@ -3360,13 +3336,25 @@
    "reverse_split": false
   },
   {
-   "price": 3.81,
-   "avg_vol": 266505,
-   "range_pct": 11.4,
-   "rally_pct": 34.0,
+   "price": 4.03,
+   "avg_vol": 122655,
+   "range_pct": 11.6,
+   "rally_pct": 65.3,
    "last_close_date": "2026-12-31",
-   "ticker": "NMAD",
-   "float": 19762649,
+   "ticker": "VRCA",
+   "float": 17178787,
+   "float_status": "unverified",
+   "float_source": "yahoo_shares_full",
+   "reverse_split": false
+  },
+  {
+   "price": 2.25,
+   "avg_vol": 121675,
+   "range_pct": 11.5,
+   "rally_pct": 54.8,
+   "last_close_date": "2026-12-31",
+   "ticker": "BESS",
+   "float": 7397573,
    "float_status": "unverified",
    "float_source": "yahoo_shares_full",
    "reverse_split": false
