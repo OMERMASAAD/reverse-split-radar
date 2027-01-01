@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-01T16:22:40.298482+00:00",
+ "updated_at": "2027-01-01T22:24:10.733834+00:00",
  "session_date": "2027-01-01",
- "master_count": 249,
- "master_built_on": "2026-12-31",
+ "master_count": 248,
+ "master_built_on": "2027-01-01",
  "universe_rules": {
   "price": [
    0.5,
@@ -16,10 +16,10 @@
  "purged": [],
  "diagnostics": {
   "funnel": {
-   "universe": 249,
-   "frames": 248,
+   "universe": 248,
+   "frames": 247,
    "no_data": 2,
-   "stale": 247,
+   "stale": 246,
    "no_runup": 0,
    "weak_runup_volume": 0,
    "no_drop": 0,
@@ -512,16 +512,6 @@
   }
  ],
  "scan_log": [
-  {
-   "at": "2026-10-27T23:03:44.763686+00:00",
-   "ok": true,
-   "coverage_pct": 100.0,
-   "frames": 305,
-   "master": 305,
-   "items": 0,
-   "complete": 0,
-   "duration_s": 16.7
-  },
   {
    "at": "2026-10-28T14:52:07.219125+00:00",
    "ok": true,
@@ -1471,20 +1461,30 @@
    "items": 0,
    "complete": 0,
    "duration_s": 11.7
+  },
+  {
+   "at": "2027-01-01T22:24:10.733834+00:00",
+   "ok": true,
+   "coverage_pct": 99.6,
+   "frames": 247,
+   "master": 248,
+   "items": 0,
+   "complete": 0,
+   "duration_s": 10.6
   }
  ],
  "last_scan": {
-  "at": "2027-01-01T16:22:40.298482+00:00",
+  "at": "2027-01-01T22:24:10.733834+00:00",
   "ok": true,
   "coverage_pct": 99.6,
-  "frames": 248,
-  "master": 249,
+  "frames": 247,
+  "master": 248,
   "items": 0,
   "complete": 0,
-  "duration_s": 11.7
+  "duration_s": 10.6
  },
  "summary": {
-  "universe": 249,
+  "universe": 248,
   "monitored": 0,
   "complete": 0,
   "ready": 0,
@@ -1526,10 +1526,10 @@
    "early_strong": 0
   },
   "funnel": {
-   "universe": 249,
-   "frames": 248,
+   "universe": 248,
+   "frames": 247,
    "no_data": 2,
-   "stale": 247,
+   "stale": 246,
    "no_runup": 0,
    "weak_runup_volume": 0,
    "no_drop": 0,
@@ -1553,15 +1553,15 @@
   "coverage_pct": 99.6
  },
  "clock": {
-  "et_time": "11:22:40",
+  "et_time": "17:24:10",
   "et_date": "2027-01-01",
-  "phase": "regular",
-  "phase_label": "الجلسة الرسمية",
+  "phase": "after_hours",
+  "phase_label": "ما بعد الإغلاق",
   "is_trading_day": true,
-  "minutes_to_close": 278,
-  "session_progress_pct": 28.7,
-  "next_scan_at": "2027-01-01T11:30:00-05:00",
-  "seconds_to_next_scan": 439
+  "minutes_to_close": null,
+  "session_progress_pct": null,
+  "next_scan_at": "2027-01-01T17:30:00-05:00",
+  "seconds_to_next_scan": 349
  },
  "uptime": {
   "runs": 96,
@@ -1570,8 +1570,8 @@
   "failed": 0,
   "ok_rate_pct": 100.0,
   "avg_duration_s": 11.9,
-  "first_at": "2026-10-27T23:03:44.763686+00:00",
-  "last_at": "2027-01-01T16:22:40.298482+00:00"
+  "first_at": "2026-10-28T14:52:07.219125+00:00",
+  "last_at": "2027-01-01T22:24:10.733834+00:00"
  },
  "rules": {
   "drop_max_pct": -30.0,
